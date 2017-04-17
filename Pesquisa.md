@@ -1,11 +1,11 @@
 ## Sumário
 [1. Tema](#1---tema)  
 [2. Problema](#2---problema)  
-[3. Objetivos](#3---Objetivos)  
-[4. Questões de pesquisa](#4---questões-de-pesquisa)  
-[5. Recursos do Produto](#5-recursos-do-produto)  
-[6. Restrições](#6-restrições)  
-[7. Requisitos Não-Funcionais](#7-requisitos-não-funcionais)
+[3. Objetivos](#3---objetivos)  
+[4. Questões de pesquisa](#4---quest%C3%B5es-de-pesquisa)  
+[5. Referencial teórico](#5---referencial-te%C3%B3rico)  
+[6. Proposta de solução](#6---proposta-de-soluc%C3%A7%C3%A3o)  
+[7. Artefatos](#7---artefatos)
 
 ## 1 - Tema
 ```Verificação da efetividade de uma ferramenta de automatização de teste de aceitação através de revisões técnicas formais```
@@ -34,7 +34,7 @@ Tendo como base esse objetivo, os objetivos específicos podem ser elencados aba
 4. A utilização de ferramentas automatizadas para a execução de testes de aceitação garantem a efetividade de tal tipo de teste?
 
 
-## Referencial teórico
+## 5 - Referencial teórico
 
 A forma convencional em que são desenvolvidos os softwares, em sua grande maioria, resume-se em estudar o problema, pensar em sua solução e posteriormente implementá-la (BERNARDO; KON, 2008). Com o passar dos anos e surgimento de novas metodologias de desenvolvimento notou-se um avanço na forma de desenvolver os softwares (na metodologia ágil com o uso cada vez mais frequente de vários tipos de testes), bem como garantir a qualidade deste sistema - com a presença do cliente, programadores, gerentes e equipe de homologação (BERNARDO; KON, 2008).
 
@@ -46,11 +46,11 @@ Uma alternativa para a realização de testes de aceitação é realizá-los de 
 
 Além disso, uma área da Engenharia de Software, também conhecida como Verificação e Validação, preocupa-se em revisar processos e artefatos inerentes ao desenvolvimento de software (PRESSMAN, 2010). Uma das técnicas, conhecida como Revisão Técnica Formal (RTF) é uma atividade de garantia de qualidade de software realizada por engenheiros de software e outros profissionais. Seu objetivo limita-se a perceber erros de implementação de software, verificar se o software satisfaz seus requisitos, garantir a padronização, desenvolvimento uniforme e tornar projetos mais administráveis (PRESSMAN, 2010).
 
-## Proposta de solução
+## 6 - Proposta de solução
 
 A solução proposta pela equipe é a utilização de formas variadas de efetuar a aceitação da funcionalidade do software de forma a verificar se os resultados gerados por ferramentas automatizadas são realmente efetivos.
 
-## Artefatos
+## 7 - Artefatos
 
 Foi dividido os artefatos que serão gerados em duas realidades diferentes. A primeira, abrange ferramentas, onde para fazer toda a verificação e validação de testes de aceitação de um software, será utilizado uma ferramenta que possa de certa forma “navegar" entre o sistema, garantindo ou não objetivos baseados em regras e/ou requisitos associados à uma ação do usuário. A segunda, abrange a fase das revisões técnicas formais, onde se irá avaliar, inspecionar e obter uma afirmação se os resultados da ferramenta é correto ou não.
 
