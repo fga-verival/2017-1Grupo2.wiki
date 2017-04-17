@@ -1,16 +1,17 @@
-# Verificação da efetividade de uma ferramenta de teste de aceitação automatizado através de revisões técnicas formais
+## Tema
+```Verificação da efetividade de uma ferramenta de teste de aceitação automatizado através de revisões técnicas formais```
 
-## PROBLEMA
+## Problema
 
-A problemática levantada é a efetividade do tipo de ferramenta que é utilizada para a automatização de testes de aceitação, bem como, a possibilidade da utilização  de revisões técnicas formais para aumentar a irrefutabilidade da ferramenta.
+A problemática levantada é saber sobre a efetividade de determinada ferramenta de automatização de testes de aceitação, bem como, a possibilidade da utilização  de revisões técnicas formais para aumentar a irrefutabilidade da ferramenta.
 
-## OBJETIVOS
+## Objetivos
 
-* **O objetivo geral da pesquisa é atestar o grau de qualidade na utilização de revisões técnicas formais a fim de garantir a efetividade de uma ferramenta de automatização de testes de aceitação.**
+O objetivo geral da pesquisa é atestar o grau de qualidade na utilização de revisões técnicas formais a fim de garantir a efetividade de uma ferramenta de automatização de testes de aceitação.
 
 Tendo como base esse objetivo, os objetivos específicos podem ser elencados abaixo:
 
-* **Aferir se as revisões técnicas são válidas para verificar a efetividade de uma ferramenta de automatização de testes de aceitação**
+* Aferir se as revisões técnicas são válidas para verificar a efetividade de uma ferramenta de automatização de testes de aceitação
 
 
 ## QUESTÕES DE PESQUISA
