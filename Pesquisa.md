@@ -1,5 +1,5 @@
 ## Tema
-```Verificação da efetividade de uma ferramenta de teste de aceitação automatizado através de revisões técnicas formais```
+```Verificação da efetividade de uma ferramenta de automatização de teste de aceitação através de revisões técnicas formais```
 
 ## Problema
 
