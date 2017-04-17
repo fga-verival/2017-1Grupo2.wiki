@@ -16,12 +16,19 @@ A problemática levantada é saber sobre a efetividade de determinada ferramenta
 
 ## 3 - Objetivos
 
+O objetivo central da pesquisa é atestar se determinada ferramenta de automatização de testes de aceitação consegue gerar resultados significativos para verificar se determinada funcionalidade do sistema está de acordo com o desejado.
+ 
+Para atingir este objetivo será utilizado como parâmetro de comparação a técnica de revisões formais, na qual, analisaremos os resultados gerados tanto pela ferramenta quanto pela técnica de revisão. A partir dessas responderemos a seguintes questões levantadas no tópico seguinte
+
+--------------------------------------------------------------------------------------------------------------
+
 O objetivo geral da pesquisa é atestar o grau de qualidade na utilização de revisões técnicas formais a fim de garantir a efetividade de uma ferramenta de automatização de testes de aceitação.
 
 Tendo como base esse objetivo, os objetivos específicos podem ser elencados abaixo:
 
 * Aferir se as revisões técnicas são válidas para verificar a efetividade de uma ferramenta de automatização de testes de aceitação
 
+---------------------------------------------------------------------------------------------------------------
 
 ## 4 - Questões de pesquisa
 
@@ -32,6 +39,10 @@ Tendo como base esse objetivo, os objetivos específicos podem ser elencados aba
 3. As revisões técnicas formais conseguem aferir sobre o resultado de uma ferramenta de teste de aceitação automatizado?
 
 4. A utilização de ferramentas automatizadas para a execução de testes de aceitação garantem a efetividade de tal tipo de teste?
+
+5. A ferramenta deve utilizar a técnica de revisões como complemento para garantir que a funcionalidade está de acordo com o desejado?
+
+6. Quais são as features e métricas da ferramenta na aplicação de testes de aceitação automatizados?
 
 
 ## 5 - Referencial teórico
