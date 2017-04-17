@@ -4,8 +4,8 @@
     -->
 ## Planejamento
 
-* [Planejamento](https://github.com/fga-verival/2017-1Grupo2/wiki/Planejamento)
+* [Pesquisa](https://github.com/fga-verival/2017-1Grupo2/wiki/pesquisa)
 
 ## Execução
 
-* [Ferramentas](https://github.com/fga-verival/2017-1Grupo2/wiki/Ferramentas)
+* [Ferramentas](https://github.com/fga-verival/2017-1Grupo2/wiki/ferramentas)
