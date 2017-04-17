@@ -4,7 +4,7 @@
 [3. Objetivos](#3---objetivos)  
 [4. Questões de pesquisa](#4---quest%C3%B5es-de-pesquisa)  
 [5. Referencial teórico](#5---referencial-te%C3%B3rico)  
-[6. Proposta de solução](#6---proposta-de-soluc%C3%A7%C3%A3o)  
+[6. Proposta de solução](#6---proposta-de-solu%C3%A7%C3%A3o)  
 [7. Artefatos](#7---artefatos)
 
 ## 1 - Tema
