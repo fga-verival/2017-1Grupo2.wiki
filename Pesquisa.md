@@ -14,18 +14,18 @@ Tendo como base esse objetivo, os objetivos específicos podem ser elencados aba
 * Aferir se as revisões técnicas são válidas para verificar a efetividade de uma ferramenta de automatização de testes de aceitação
 
 
-## QUESTÕES DE PESQUISA
+## Questões de pesquisa
 
 1. **É possível garantir que uma funcionalidade está validada com o resultado de uma ferramenta de teste de aceitação automatizado?**
 
-2. A aplicação de revisões técnicas formais sobre o mesmo escopo da execução de testes de aceitação automatizados garantem a efetividade da ferramenta?
+2. A aplicação de revisões técnicas formais sobre o mesmo escopo da execução de testes de aceitação automatizados garante a efetividade da ferramenta?
 
 3. As revisões técnicas formais conseguem aferir sobre o resultado de uma ferramenta de teste de aceitação automatizado?
 
 4. A utilização de ferramentas automatizadas para a execução de testes de aceitação garantem a efetividade de tal tipo de teste?
 
 
-## REFERENCIAL TEÓRICO
+## Referencial teórico
 
 A forma convencional em que são desenvolvidos os softwares, em sua grande maioria, resume-se em estudar o problema, pensar em sua solução e posteriormente implementá-la (BERNARDO; KON, 2008). Com o passar dos anos e surgimento de novas metodologias de desenvolvimento notou-se um avanço na forma de desenvolver os softwares (na metodologia ágil com o uso cada vez mais frequente de vários tipos de testes), bem como garantir a qualidade deste sistema - com a presença do cliente, programadores, gerentes e equipe de homologação (BERNARDO; KON, 2008).
 
@@ -37,11 +37,11 @@ Uma alternativa para a realização de testes de aceitação é realizá-los de 
 
 Além disso, uma área da Engenharia de Software, também conhecida como Verificação e Validação, preocupa-se em revisar processos e artefatos inerentes ao desenvolvimento de software (PRESSMAN, 2010). Uma das técnicas, conhecida como Revisão Técnica Formal (RTF) é uma atividade de garantia de qualidade de software realizada por engenheiros de software e outros profissionais. Seu objetivo limita-se a perceber erros de implementação de software, verificar se o software satisfaz seus requisitos, garantir a padronização, desenvolvimento uniforme e tornar projetos mais administráveis (PRESSMAN, 2010).
 
-## PROPOSTAS DE SOLUÇÃO
+## Proposta de solução
 
 A solução proposta pela equipe é a utilização de formas variadas de efetuar a aceitação da funcionalidade do software de forma a verificar se os resultados gerados por ferramentas automatizadas são realmente efetivos.
 
-## ARTEFATOS
+## Artefatos
 
 Foi dividido os artefatos que serão gerados em duas realidades diferentes. A primeira, abrange ferramentas, onde para fazer toda a verificação e validação de testes de aceitação de um software, será utilizado uma ferramenta que possa de certa forma “navegar" entre o sistema, garantindo ou não objetivos baseados em regras e/ou requisitos associados à uma ação do usuário. A segunda, abrange a fase das revisões técnicas formais, onde se irá avaliar, inspecionar e obter uma afirmação se os resultados da ferramenta é correto ou não.
 
@@ -83,7 +83,7 @@ Com a escolha bem definida da ferramenta, e com uma checklist bem definida acerc
 
 Como a checklist foi categorizada, o relatório mostrará os resultados separados por cenário. E então, ao final da análise de todo seu contexto, terá os resultados e um relatório de forma completa e geral, colocando na balança todas as comparações efetuadas de acordo com a ferramenta, e a revisão da checklist. No final do relatório, será dado uma conclusão final acerca de todo o projeto e se os testes cobertos pela ferramenta realmente cobriram os objetivos cuidadosamente elaborados pela checklist.
 
-## REFERÊNCIAS
+## Referências 
 
 BERNARDO, Paulo C; KON, Fabio. A Importância dos Testes Automatizados. Engenharia de Software Magazine, volume 1, p54-57. 2008. Disponível em:  <https://www.ime.usp.br/~kon/papers/EngSoftMagazine-IntroducaoTestes.pdf>. Acesso em: 16 de abril de 2017.
 
