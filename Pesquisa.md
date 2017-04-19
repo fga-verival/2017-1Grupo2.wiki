@@ -33,22 +33,18 @@ Levantar parametros para comparar as ferramentas de teste de aceitação**
 Averiguar a mais indica para a aplicação selecionada, no caso a plataforma de jogos
 Definir a atuação das revisões técnicas formais na validação dos resultados da ferramenta
 Escolher os mecanismos de revisões técnicas formais
-Aplicação das revisoes tecnicas formais no resultado gerado pela ferramenta
+Aplicação das revisões técnicas formais no resultado gerado pela ferramenta
 Verificar se o mecanismos(checklist) escolhidos se adequaram para a validação dos resultados da ferramenta
 
 ## 4. Questões de pesquisa
 
-1. **É possível garantir que uma funcionalidade está validada com o resultado de uma ferramenta de teste de aceitação automatizado?**
+1. **É possível garantir que uma funcionalidade está validada com o resultado de uma ferramenta de teste de aceitação automatizado?**<!-- NÃO É A QUESTÃO PRINCIPAL -->
 
-2. A aplicação de revisões técnicas formais sobre o mesmo escopo da execução de testes de aceitação automatizados garante a efetividade da ferramenta?
+2. A aplicação de revisões técnicas formais sobre o escopo do resultado da execução de testes de aceitação automatizados garantem a confiabilidade da ferramenta? 
 
 3. As revisões técnicas formais conseguem aferir sobre o resultado de uma ferramenta de teste de aceitação automatizado?
 
-4. A utilização de ferramentas automatizadas para a execução de testes de aceitação garantem a efetividade de tal tipo de teste?
-
-5. A ferramenta deve utilizar a técnica de revisões como complemento para garantir que a funcionalidade está de acordo com o desejado?
-
-6. Quais são as features e métricas da ferramenta na aplicação de testes de aceitação automatizados?
+A Validação de uma ferramenta de automatização de testes de aceitação gera resultados "significativos" para o que se é esperado utilizando mecanismos de revisões de técnicas formais.
 
 
 ## 5. Referencial teórico
