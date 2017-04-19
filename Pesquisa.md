@@ -22,22 +22,15 @@
 
 ## 3. Objetivos
 
-<p align="justify"> O objetivo central da pesquisa é atestar se determinada ferramenta de automatização de testes de aceitação consegue gerar resultados significativos para verificar se determinada funcionalidade do sistema está de acordo com o desejado.
- 
+### 3.1 Objetivo geral
+<p align="justify"> O objetivo geral da pesquisa é atestar se determinada ferramenta de automatização de testes de aceitação consegue gerar resultados significativos para validar se determinada funcionalidade do sistema está de acordo com o desejado.
+
 <p align="justify"> Para atingir este objetivo será utilizado como parâmetro de comparação a técnica de revisões formais, na qual, analisaremos os resultados gerados tanto pela ferramenta quanto pela técnica de revisão. A partir dessas responderemos a seguintes questões levantadas no tópico seguinte.
 
-<!--
---------------------------------------------------------------------------------------------------------------
+### 3.2 Objetivo específicos
+<p align="justify">Levantar possíveis ferramentas para a pesquisa
 
-O objetivo geral da pesquisa é atestar o grau de qualidade na utilização de revisões técnicas formais a fim de garantir a efetividade de uma ferramenta de automatização de testes de aceitação.
-
-Tendo como base esse objetivo, os objetivos específicos podem ser elencados abaixo:
-
-* Aferir se as revisões técnicas são válidas para verificar a efetividade de uma ferramenta de automatização de testes de aceitação 
-
----------------------------------------------------------------------------------------------------------------
--->
-
+ 
 ## 4. Questões de pesquisa
 
 1. **É possível garantir que uma funcionalidade está validada com o resultado de uma ferramenta de teste de aceitação automatizado?**
