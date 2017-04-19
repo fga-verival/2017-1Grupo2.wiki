@@ -28,9 +28,14 @@
 <p align="justify"> Para atingir este objetivo será utilizado como parâmetro de comparação a técnica de revisões formais, na qual, analisaremos os resultados gerados tanto pela ferramenta quanto pela técnica de revisão. A partir dessas responderemos a seguintes questões levantadas no tópico seguinte.
 
 ### 3.2 Objetivo específicos
-<p align="justify">Levantar possíveis ferramentas para a pesquisa
+<p align="justify">Levantar possíveis ferramentas de teste de aceitação para a pesquisa
+Levantar parametros para comparar as ferramentas de teste de aceitação**
+Averiguar a mais indica para a aplicação selecionada, no caso a plataforma de jogos
+Definir a atuação das revisões técnicas formais na validação dos resultados da ferramenta
+Escolher os mecanismos de revisões técnicas formais
+Aplicação das revisoes tecnicas formais no resultado gerado pela ferramenta
+Verificar se o mecanismos(checklist) escolhidos se adequaram para a validação dos resultados da ferramenta
 
- 
 ## 4. Questões de pesquisa
 
 1. **É possível garantir que uma funcionalidade está validada com o resultado de uma ferramenta de teste de aceitação automatizado?**
