@@ -14,11 +14,11 @@
 
 ## 1. Tema
 
-**Verificação da efetividade de uma ferramenta de automatização de teste de aceitação através de revisões técnicas formais.**
+**Validação da confiabilidade dos resultados de uma ferramenta de automatização de testes de aceitação através de revisões técnicas formais..**
 
 ## 2. Problema
 
-<p align="justify"> A problemática levantada é saber sobre a efetividade de determinada ferramenta de automatização de testes de aceitação, bem como, a possibilidade da utilização  de revisões técnicas formais para aumentar a irrefutabilidade da ferramenta.
+<p align="justify"> A problemática levantada é saber sobre a confiabilidade dos resultados de determinada ferramenta de automatização de testes de aceitação, bem como, a possibilidade da utilização de revisões técnicas formais para aumentar a irrefutabilidade da ferramenta.
 
 ## 3. Objetivos
 
@@ -29,7 +29,7 @@
 
 ### 3.2 Objetivo específicos
 <p align="justify">Levantar possíveis ferramentas de teste de aceitação para a pesquisa
-Levantar parametros para comparar as ferramentas de teste de aceitação**
+Levantar parâmetros para comparar as ferramentas de teste de aceitação**
 Averiguar a mais indica para a aplicação selecionada, no caso a plataforma de jogos
 Definir a atuação das revisões técnicas formais na validação dos resultados da ferramenta
 Escolher os mecanismos de revisões técnicas formais
@@ -38,7 +38,7 @@ Verificar se o mecanismos(checklist) escolhidos se adequaram para a validação 
 
 ## 4. Questões de pesquisa
 
-1. **É possível garantir que uma funcionalidade está validada com o resultado de uma ferramenta de teste de aceitação automatizado?**<!-- NÃO É A QUESTÃO PRINCIPAL -->
+1. **É possível garantir que uma funcionalidade está validada com o resultado de uma ferramenta de teste de aceitação automatizado?**
 
 2. A aplicação de revisões técnicas formais sobre o escopo do resultado da execução de testes de aceitação automatizados garantem a confiabilidade da ferramenta? 
 
