@@ -19,7 +19,8 @@ Uma revisão pode ser definida como sendo uma leitura crítica do artefato e da 
 
 
 REFERÊNCIAS
-AUTOR. TITULO. LOCAL. ANO. Disponível em:  [convergecom](http://convergecom.com.br/tiinside/services/14/10/2016/5-ferramentas-de-automacao-de-testes-para-projetos-digitais/). Acesso em: 16 de abril de 2017. 
+
+http://convergecom.com.br/tiinside/services/14/10/2016/5-ferramentas-de-automacao-de-testes-para-projetos-digitais/
 
 http://www.qualister.com.br/blog/automacao-de-testes-com-badboy-parte-1-introducao
 
