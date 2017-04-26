@@ -14,7 +14,7 @@
 
 ## 1. Tema
 
-**Validação da confiabilidade dos resultados de uma ferramenta de automatização de testes de aceitação através de revisões técnicas formais.**
+**Pesquisa-ação da validação da confiabilidade dos resultados de uma ferramenta de automatização de testes de aceitação através de revisões técnicas formais.**
 
 ## 2. Problema
 
