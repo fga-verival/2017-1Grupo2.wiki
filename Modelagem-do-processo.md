@@ -1,6 +1,6 @@
 ## Modelagem do processo
 
-   IMAGEM
+![Processo](images/processo.png)
 
 ## Descrição das atividades
 
