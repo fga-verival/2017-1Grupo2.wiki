@@ -23,6 +23,8 @@
 
 ## 3. Metodologia
 
+<p align="justify"> A metodologia definida para a pesquisa será a pesquisa-ação. De acordo com as características do projeto e interação entre a equipe de Verificação e Validação com o grupo pesquisado, esta metodologia fornece uma forma mais adequada de coleta e dados para o trabalho.
+
 <p align="justify"> “A pesquisa-ação é um tipo de pesquisa social com base empírica que é concebida e realizada em estreita associação com uma ação ou com a resolução de um problema coletivo e no qual os pesquisadores e os participantes representativos da situação ou do problema estão envolvidos de modo cooperativo ou participativo.” (Thiollent, 1986).
 
 <p align="justify"> A pesquisa-ação se diferencia da pesquisa participante principalmente no que se refere forma de agir do pesquisador. Para (Marconi, 2016), na observação participante o pesquisador se insere na realidade do grupo pesquisado e vivencia a experiência em questão. Já na pesquisa-ação, além dessa inserção, é feita uma ação planejada de acordo com as propostas da pesquisa (Thiollent, 1986). Logo, além do contato e envolvimento direto dos pesquisadores com o grupos pesquisado, deve haver um desempenho de atividades explícitas que influenciam no meio da pesquisa.
