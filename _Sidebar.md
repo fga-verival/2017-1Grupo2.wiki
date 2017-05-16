@@ -2,9 +2,14 @@
     :arrows_clockwise: review
     :ballot_box_with_check: todo
     -->
-## Quiz
 
-* [Atividade](https://github.com/fga-verival/2017-1Grupo2/wiki/quiz)
+## V&V para Adquirentes de Software
+
+* [Ciclo de Vida](https://github.com/fga-verival/2017-1Grupo2/wiki/ciclo-de-vida)
+* [MPS.BR](https://github.com/fga-verival/2017-1Grupo2/wiki/mpsbr)
+* [Processo](https://github.com/fga-verival/2017-1Grupo2/wiki/quiz)
+
+# Pesquisa Final
 
 ## Planejamento
 
