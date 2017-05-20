@@ -22,7 +22,9 @@ Este documento contém os artefatos e documentos de consultas referêntes as apr
 
 * [ISO_IEC_IEEE 29119-5](referencial_teorico/trabalho1/ISO_IEC_IEEE_29119-5.pdf)
 
-[Acceptance\ Test\ Engineering\ Guide\ Vol\ I\ RC1\ Full\ 102609](referencial_teorico/trabalho1/Acceptance\ Test\ Engineering\ Guide\ Vol\ I\ RC1\ Full\ 102609.pdf)
+* [Acceptance Test Engineering Guide Vol I RC1 Full 102609](referencial_teorico/trabalho1/Acceptance\ Test\ Engineering\ Guide\ Vol\ I\ RC1\ Full\ 102609.pdf)
+
+* [Trade-off between automated and manual software testing]('Trade-off between automated and manual software testing .pdf')
 
 ### Cruzada 1
 
