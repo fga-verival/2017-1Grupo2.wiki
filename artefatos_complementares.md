@@ -12,7 +12,7 @@ Este documento contém os artefatos e documentos de consultas referêntes as apr
 
 * [ISO29119](referencial_teorico/trabalho1/ISO29119.pdf)
 
-* [ISO_IEC_IEEE 29119-1](referencial_teorico/trabalho1/ISO_IEC_IEEE\ 29119-1.pdf)
+* [ISO_IEC_IEEE 29119-1](referencial_teorico/trabalho1/ISO_IEC_IEEE_29119-1.pdf)
 
 * [ISO_IEC_IEEE 29119-2](referencial_teorico/trabalho1/ISO_IEC_IEEE\ 29119-2.pdf)
 
@@ -24,7 +24,7 @@ Este documento contém os artefatos e documentos de consultas referêntes as apr
 
 * [ISO19011](referencial_teorico/cruzada1/ABNTISO19011.pdf)
 
-* [Economic Benefits](referencial_teorico/cruzada1/economic-venefits.pdf)
+* [Economic Benefits](referencial_teorico/cruzada1/economic-benefits.pdf)
 
 * [Quadro Resumo](referencial_teorico/cruzada1/quadro-resumo.pdf)
 
