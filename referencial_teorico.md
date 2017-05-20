@@ -1,7 +1,28 @@
-## Referêncial Teórico
+## Artefatos Complementares
 
-### Apresentações
-[Apresentação Trabalho 1](referencial_teorico/apresentacao/apresentacao1.pdf)
-### Cruzada 1
+Este documento contém os artefatos e documentos de consultas referêntes as apresentações do grupo e atividades necessárias.
 
 ### Trabalho 1
+
+#### Apresentações
+
+* [Apresentação Trabalho 1](referencial_teorico/apresentacao/apresentacao1.pdf)
+
+#### Referêncial Teórico
+
+
+### Cruzada 1
+
+* [Apresentação Cruazada](referencial_teorico/apresentacao/apresentacao_cruzada.pptx)
+
+#### Referêncial Teórico
+
+* [ISO19011](referencial_teorico/cruzada1/ABNTISO19011.pdf)
+
+* [Economic Benefits](referencial_teorico/cruzada1/economic-venefits.pdf)
+
+* [Quadro Resumo](referencial_teorico/cruzada1/quadro-resumo.pdf)
+
+* [Teruel](referencial_teorico/cruzada1/teruel-evandro-carlos.pdf)
+
+* [TQM](referencial_teorico/cruzada1/TQMSoftareAuditing.pdf)
