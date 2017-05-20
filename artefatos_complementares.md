@@ -38,7 +38,7 @@ Este documento contém os artefatos e documentos de consultas referêntes as apr
 
 ### Cruzada 1
 
-* [Apresentação Cruazada](referencial_teorico/apresentacao/apresentacao_cruzada.pptx)
+* [Apresentação Cruzada](referencial_teorico/apresentacao/apresentacao_cruzada.pptx)
 
 #### Referêncial Teórico
 
