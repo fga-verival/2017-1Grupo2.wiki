@@ -16,6 +16,12 @@ Este documento contém os artefatos e documentos de consultas referêntes as apr
 
 * [ISO_IEC_IEEE 29119-2](referencial_teorico/trabalho1/ISO_IEC_IEEE 29119-2.pdf)
 
+* [ISO_IEC_IEEE 29119-3](referencial_teorico/trabalho1/ISO_IEC_IEEE 29119-3.pdf)
+
+* [ISO_IEC_IEEE 29119-4](referencial_teorico/trabalho1/ISO_IEC_IEEE 29119-4.pdf)
+
+* [ISO_IEC_IEEE 29119-5](referencial_teorico/trabalho1/ISO_IEC_IEEE 29119-5.pdf)
+
 ### Cruzada 1
 
 * [Apresentação Cruazada](referencial_teorico/apresentacao/apresentacao_cruzada.pptx)
@@ -31,3 +37,7 @@ Este documento contém os artefatos e documentos de consultas referêntes as apr
 * [Teruel](referencial_teorico/cruzada1/teruel-evandro-carlos.pdf)
 
 * [TQM](referencial_teorico/cruzada1/TQMSoftareAuditing.pdf)
+
+### Quiz
+
+#### V&V para Adquirentes de Software
