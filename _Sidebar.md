@@ -20,6 +20,8 @@
 
 * [Ferramentas](https://github.com/fga-verival/2017-1Grupo2/wiki/ferramentas)
 
+* [Execução](https://github.com/fga-verival/2017-1Grupo2/wiki/execucao)
+
 ## Artefatos
 
 * [Artefatos Complementares](https://github.com/fga-verival/2017-1Grupo2/wiki/artefatos_complementares)
