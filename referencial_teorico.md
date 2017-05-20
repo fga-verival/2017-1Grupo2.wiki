@@ -10,6 +10,11 @@ Este documento contém os artefatos e documentos de consultas referêntes as apr
 
 #### Referêncial Teórico
 
+* [ISO29119](referencial_teorico/trabalho1/ISO29119.pdf)
+
+* [ISO_IEC_IEEE 29119-1](referencial_teorico/trabalho1/ISO_IEC_IEEE 29119-1.pdf)
+
+* [ISO_IEC_IEEE 29119-2](referencial_teorico/trabalho1/ISO_IEC_IEEE 29119-2.pdf)
 
 ### Cruzada 1
 
