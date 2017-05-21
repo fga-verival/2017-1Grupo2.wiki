@@ -1,6 +1,6 @@
 ## Modelagem do processo
 
-Segue abaixo a imagem do processo sobre **Adquirentes de Software**.
+Segue abaixo a imagem do processo sobre **Adquirentes de Software**. a
 
 ![processo](images/processo_quiz.jpg)
 
