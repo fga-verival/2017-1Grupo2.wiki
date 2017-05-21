@@ -4,7 +4,7 @@ Este documento contém os artefatos e documentos de consultas referêntes as apr
 
 ### Trabalho 1
 
-#### Apresentações
+#### Apresentação
 
 * [Apresentação Trabalho 1](referencial_teorico/apresentacao/apresentacao1.pdf)
 
@@ -36,7 +36,9 @@ Este documento contém os artefatos e documentos de consultas referêntes as apr
 
 * [Web Application Tests with Selenium](referencial_teorico/trabalho1/Web_Application_Tests_with_Selenium.pdf)
 
-### Cruzada 1
+### Cruzada 1 Auditoria
+
+#### Apresentação
 
 * [Apresentação Cruzada](referencial_teorico/apresentacao/apresentacao_cruzada.pptx)
 
