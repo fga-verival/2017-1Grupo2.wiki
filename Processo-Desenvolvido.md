@@ -46,7 +46,7 @@ O processo possui apenas 7 atividades e é voltado para adquirentes públicos, o
 - **Responsáveis:** Auditor.
 
 ### Atividade: Realizar Reunião de Implantação Experimental
-- **Descrição:**
-- **Artefato de entrada:**
+- **Descrição:** Tal atividade tem como objetivo realizar o teste da implantação do Software em Aquisição. A partir do feedback dos feedbacks dos usuários é possível comprovar de fato se o que foi especificado nos Termos de Referência foram cumpridos pela empresa contratada.
+- **Artefato de entrada:** 
 - **Artefato de saída:**
 - **Responsáveis:**
