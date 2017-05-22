@@ -6,7 +6,7 @@ Abaixo segue a imagem do processo proposto pelo guia.
 
 ![Processo](images/aquisicao.png)
 
-Com o propósito de se encontrar algo mais prático, que já tenha sido aplicado, foi buscado exemplos de processos adaptados. Dessa maneira, encontrou-se no site da prefeitura do Rio de Janeiro um processo de aquisição de software bem estruturado e especificado. É possível encontrar o modelagem no seguinte _link_: [http://aquisicaosoftware.rio.rj.gov.br/fluxo-de-aquisicao-de-software](http://aquisicaosoftware.rio.rj.gov.br/fluxo-de-aquisicao-de-software)
+Com o propósito de se encontrar algo mais prático, que já tenha sido aplicado, foi buscado exemplos de processos adaptados. Dessa maneira, encontrou-se no [site](http://prefeitura.rio/web/aquisicaodesoftware/processo-de-aquisicao-de-software) da prefeitura do Rio de Janeiro um processo de aquisição de software bem estruturado e especificado. É possível encontrar o modelagem no seguinte _link_: [http://aquisicaosoftware.rio.rj.gov.br/fluxo-de-aquisicao-de-software](http://aquisicaosoftware.rio.rj.gov.br/fluxo-de-aquisicao-de-software)
 
 O interessante do processo identificado acima é que possui atividades específicas para a validação de documentos, como o Plano de Iniciação, e também para atividades, como a implantação do Plano de Iniciação. 
 
