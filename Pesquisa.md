@@ -31,6 +31,32 @@
 
 <p align="justify"> Um dos benefícios diretos da pesquisa-ação em relação a pesquisa convencional é no tipo de dados obtidos. Em uma pesquisa convencional, o pesquisado é apenas um executor das ações pre-determinadas e seus dados são obtidos de forma estática com questionários ou entrevistas. Já na pesquisa-ação, é possível obter dados de comportamentos e decisões de maneira dinâmica. Esses dados não são só em relação aos fatos que ocorreram, mas também em relação ao processo de tomada de decisão ou conflitos envolvidos (Thiollent, 1986).
 
+### 3.1. Justificativa da Metodologia
+
+<p align="justify">A pesquisa ação tem uma forte vertente na área social. Tendo em vista a área da educação, ela pode promover o desenvolvimento de conhecimento por parte dos pesquisados e também seu uso de uma forma mais efetiva (Thiollent, 1986). 
+<p align="justify">Essa metodologia permite, não só a observação de um grupo específico em um contexto de pesquisa, mas permite conceber uma pesquisa com uma finalidade prática. Ou seja, pretende-se fazer a pesquisa e executar uma determinada ação, sendo seu resultado tão importante quanto a pesquisa em si. O grupo de Verificação e Validação (Ver&Val) tem o objetivo específico de pesquisa. Já o grupo de Gestão de Portfólios e Projetos (GPP), que também tem integrantes de Ver&Val, atua como orientador do grupo de Métodos de Desenvolvimento de Software (MDS) com o objetivo do desenvolvimento efetivo das técnicas propostas. Dessa forma, a pesquisa ação é uma escolha adequada para se usar.
+<p align="justify">Alguns tópicos relativos a pesquisa ação que justificaram sua escolha (Thiollent, 1986):
+
+* **Há uma ampla e explícita entre pesquisadores e pesquisados:** Isso se dá pelo envolvimento dos membros da equipe de Ver&Val serem orientadores  de MDS na disciplina GPP;
+* **Objetivo de pesquisa:** Proposto pela equipe de Ver&Val;
+* **Objetivo específico de resolução do problema:** O resultado dos testes de aceitação que a equipe de MDS e GPP vai gerar é importante no domínio do problema;
+* **Há durante a pesquisa um acompanhamento dos atores:** O grupo de pesquisa tem uma influência direta nas ações tomadas pelos pesquisados.
+* **A pesquisa não se limita a uma forma de ação:** O objetivo além da pesquisa é aumentar o conhecimento sobre determinado tema, no caso, testes de aceitação e seus resultados;
+
+<p align="justify">Levando em conta a forma como estão relacionados pesquisadores (Ver&Val), orientadores (GPP) e pesquisados (MDS), entende-se que uma boa abordagem de pesquisa seja a pesquisa ação. Esse envolvimento das partes pode possibilitar melhores resultados para os objetivos das partes envolvidas.
+
+### 3.2. Papéis
+
+<p align="justify">Em nossa pesquisa-ação utilizaremos dos recursos de 3 papéis. Sendo esses:
+
+* **Testador**: Tem como objetivo fazer os testes de aceitação na ferramenta determinada pelos pesquisadores.
+
+* **Pesquisador**: Tem como objetivos definir as ferramentas que serão utilizadas para a obtenção dos dados e para avaliação dos mesmos. Assim como, coletar os dados aplicando as revisões técnicas formais e analisado os mesmos para confirmar se os objetivos da pesquisa-ação foram alcançados.
+
+* **Orientador**: Tem como objetivo auxiliar a equipe de pesquisadores no processo de pesquisa-ação.
+
+<p align="justify">Os papéis de pesquisador e testador serão executados pelos membros da equipe de alunos da disciplina de Verificação e Validação de Software. A equipe de testadores será constituída também dos membros da disciplina de Metodologias de Desenvolvimento de Software. Enquanto, o papel de orientador será executado pelo professor e monitor da disciplina.
+
 ## 4. Objetivos
 
 ### 4.1 Objetivo geral
