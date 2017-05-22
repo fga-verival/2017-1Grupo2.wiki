@@ -1,5 +1,3 @@
-# Ferramentas
-
 De acordo com o objetivo proposto, foram pesquisadas ferramentas para realizar testes automatizados, de forma a avaliar sua viabilidade à ser aplicada no contexto do projeto, desenvolvido utilizando o framework Django. Dentre elas, já com as respectivas análises, podemos citar:
 
 1. **Selenium Web Driver** - API que permite a automação em testes de aplicativos WEB para os principais navegadores. É possível automatizar utilizando HTML, CSS ou XPATH. É compatível com diversas linguagens de programação como Java, C# e Ruby. Apresenta vasta  documentação e disponibilidade de informação gerada pela comunidade para integração com Django.
