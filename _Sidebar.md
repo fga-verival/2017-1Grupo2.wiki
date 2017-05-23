@@ -6,7 +6,7 @@
 ## V&V para Adquirentes de Software
 
 * [Ciclo de Vida](https://github.com/fga-verival/2017-1Grupo2/wiki/Ciclo-de-Vida)
-* [MPS.BR](https://github.com/fga-verival/2017-1Grupo2/wiki/MPSBR)
+* [MPS.BR](https://github.com/fga-verival/2017-1Grupo2/wiki/MPS.BR)
 * [Processo](https://github.com/fga-verival/2017-1Grupo2/wiki/Processo-Desenvolvido)
 
 # Pesquisa Final
