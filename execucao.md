@@ -38,8 +38,8 @@ De acordo com as métricas definidas, checklist definido e dados coletados do pr
 
 Após todos os testes de aceitação serem feitos com a utilização da ferramenta **selenium** foi executado análise desses artefatos com a utilização de uma ferramenta de análise estática chamada [flake8](http://flake8.pycqa.org/en/latest/).
 
-A ferramenta indicou vários erros, que podem ser conferidos no seguinte arquivo:
+A ferramenta indicou no total **256** erros, que podem ser conferidos no seguinte arquivo:
 
 * [issues](data/issues.txt)
 
-A análise desses erros e interpretação dessas informações vão ser feitas ao longo da execução do trabalho.
+A análise e interpretação desses erros vão ser feitas ao longo da execução do trabalho.
