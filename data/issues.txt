@@ -1,0 +1,256 @@
+./tc25.py:3:1: F401 'time' imported but unused
+./tc25.py:3:1: F401 're' imported but unused
+./tc25.py:3:16: E401 multiple imports on one line
+./tc25.py:5:1: E302 expected 2 blank lines, found 1
+./tc25.py:8:80: E501 line too long (90 > 79 characters)
+./tc25.py:10:1: W293 blank line contains whitespace
+./tc25.py:16:1: W293 blank line contains whitespace
+./tc25.py:21:1: E305 expected 2 blank lines after class or function definition, found 1
+./tc59.py:3:1: F401 'time' imported but unused
+./tc59.py:3:1: F401 're' imported but unused
+./tc59.py:3:16: E401 multiple imports on one line
+./tc59.py:5:1: E302 expected 2 blank lines, found 1
+./tc59.py:8:80: E501 line too long (90 > 79 characters)
+./tc59.py:10:1: W293 blank line contains whitespace
+./tc59.py:21:1: W293 blank line contains whitespace
+./tc59.py:26:1: E305 expected 2 blank lines after class or function definition, found 1
+./tc23.py:3:1: F401 'time' imported but unused
+./tc23.py:3:1: F401 're' imported but unused
+./tc23.py:3:16: E401 multiple imports on one line
+./tc23.py:5:1: E302 expected 2 blank lines, found 1
+./tc23.py:8:80: E501 line too long (90 > 79 characters)
+./tc23.py:10:1: W293 blank line contains whitespace
+./tc23.py:17:1: W293 blank line contains whitespace
+./tc23.py:22:1: E305 expected 2 blank lines after class or function definition, found 1
+./tc02.py:3:1: F401 'time' imported but unused
+./tc02.py:3:1: F401 're' imported but unused
+./tc02.py:3:16: E401 multiple imports on one line
+./tc02.py:5:1: E302 expected 2 blank lines, found 1
+./tc02.py:8:80: E501 line too long (90 > 79 characters)
+./tc02.py:10:1: W293 blank line contains whitespace
+./tc02.py:18:1: W293 blank line contains whitespace
+./tc02.py:23:1: E305 expected 2 blank lines after class or function definition, found 1
+./tc31.py:3:1: F401 'time' imported but unused
+./tc31.py:3:1: F401 're' imported but unused
+./tc31.py:3:16: E401 multiple imports on one line
+./tc31.py:5:1: E302 expected 2 blank lines, found 1
+./tc31.py:8:80: E501 line too long (90 > 79 characters)
+./tc31.py:10:1: W293 blank line contains whitespace
+./tc31.py:17:1: W293 blank line contains whitespace
+./tc31.py:22:1: E305 expected 2 blank lines after class or function definition, found 1
+./tc34.py:3:1: F401 'time' imported but unused
+./tc34.py:3:1: F401 're' imported but unused
+./tc34.py:3:16: E401 multiple imports on one line
+./tc34.py:5:1: E302 expected 2 blank lines, found 1
+./tc34.py:8:80: E501 line too long (90 > 79 characters)
+./tc34.py:10:1: W293 blank line contains whitespace
+./tc34.py:18:1: W293 blank line contains whitespace
+./tc34.py:23:1: E305 expected 2 blank lines after class or function definition, found 1
+./tc55.py:3:1: F401 'time' imported but unused
+./tc55.py:3:1: F401 're' imported but unused
+./tc55.py:3:16: E401 multiple imports on one line
+./tc55.py:5:1: E302 expected 2 blank lines, found 1
+./tc55.py:8:80: E501 line too long (90 > 79 characters)
+./tc55.py:10:1: W293 blank line contains whitespace
+./tc55.py:21:1: W293 blank line contains whitespace
+./tc55.py:26:1: E305 expected 2 blank lines after class or function definition, found 1
+./tc513.py:3:1: F401 'time' imported but unused
+./tc513.py:3:1: F401 're' imported but unused
+./tc513.py:3:16: E401 multiple imports on one line
+./tc513.py:5:1: E302 expected 2 blank lines, found 1
+./tc513.py:8:80: E501 line too long (90 > 79 characters)
+./tc513.py:10:1: W293 blank line contains whitespace
+./tc513.py:20:1: W293 blank line contains whitespace
+./tc513.py:25:1: E305 expected 2 blank lines after class or function definition, found 1
+./tc515.py:3:1: F401 'time' imported but unused
+./tc515.py:3:1: F401 're' imported but unused
+./tc515.py:3:16: E401 multiple imports on one line
+./tc515.py:5:1: E302 expected 2 blank lines, found 1
+./tc515.py:8:80: E501 line too long (90 > 79 characters)
+./tc515.py:10:1: W293 blank line contains whitespace
+./tc515.py:17:1: W293 blank line contains whitespace
+./tc515.py:22:1: E305 expected 2 blank lines after class or function definition, found 1
+./tc510.py:3:1: F401 'time' imported but unused
+./tc510.py:3:1: F401 're' imported but unused
+./tc510.py:3:16: E401 multiple imports on one line
+./tc510.py:5:1: E302 expected 2 blank lines, found 1
+./tc510.py:8:80: E501 line too long (90 > 79 characters)
+./tc510.py:10:1: W293 blank line contains whitespace
+./tc510.py:21:1: W293 blank line contains whitespace
+./tc510.py:26:1: E305 expected 2 blank lines after class or function definition, found 1
+./tc32.py:3:1: F401 'time' imported but unused
+./tc32.py:3:1: F401 're' imported but unused
+./tc32.py:3:16: E401 multiple imports on one line
+./tc32.py:5:1: E302 expected 2 blank lines, found 1
+./tc32.py:8:80: E501 line too long (90 > 79 characters)
+./tc32.py:10:1: W293 blank line contains whitespace
+./tc32.py:18:1: W293 blank line contains whitespace
+./tc32.py:23:1: E305 expected 2 blank lines after class or function definition, found 1
+./tc41.py:3:1: F401 'time' imported but unused
+./tc41.py:3:1: F401 're' imported but unused
+./tc41.py:3:16: E401 multiple imports on one line
+./tc41.py:5:1: E302 expected 2 blank lines, found 1
+./tc41.py:8:80: E501 line too long (90 > 79 characters)
+./tc41.py:10:1: W293 blank line contains whitespace
+./tc41.py:21:1: W293 blank line contains whitespace
+./tc41.py:26:1: E305 expected 2 blank lines after class or function definition, found 1
+./tc06.py:3:1: F401 'time' imported but unused
+./tc06.py:3:1: F401 're' imported but unused
+./tc06.py:3:16: E401 multiple imports on one line
+./tc06.py:5:1: E302 expected 2 blank lines, found 1
+./tc06.py:8:80: E501 line too long (90 > 79 characters)
+./tc06.py:10:1: W293 blank line contains whitespace
+./tc06.py:17:1: W293 blank line contains whitespace
+./tc06.py:22:1: E305 expected 2 blank lines after class or function definition, found 1
+./tc42.py:3:1: F401 'time' imported but unused
+./tc42.py:3:1: F401 're' imported but unused
+./tc42.py:3:16: E401 multiple imports on one line
+./tc42.py:5:1: E302 expected 2 blank lines, found 1
+./tc42.py:8:80: E501 line too long (90 > 79 characters)
+./tc42.py:10:1: W293 blank line contains whitespace
+./tc42.py:21:1: W293 blank line contains whitespace
+./tc42.py:26:1: E305 expected 2 blank lines after class or function definition, found 1
+./tc54.py:3:1: F401 'time' imported but unused
+./tc54.py:3:1: F401 're' imported but unused
+./tc54.py:3:16: E401 multiple imports on one line
+./tc54.py:5:1: E302 expected 2 blank lines, found 1
+./tc54.py:8:80: E501 line too long (90 > 79 characters)
+./tc54.py:10:1: W293 blank line contains whitespace
+./tc54.py:19:1: W293 blank line contains whitespace
+./tc54.py:24:1: E305 expected 2 blank lines after class or function definition, found 1
+./tc33.py:3:1: F401 'time' imported but unused
+./tc33.py:3:1: F401 're' imported but unused
+./tc33.py:3:16: E401 multiple imports on one line
+./tc33.py:5:1: E302 expected 2 blank lines, found 1
+./tc33.py:8:80: E501 line too long (90 > 79 characters)
+./tc33.py:10:1: W293 blank line contains whitespace
+./tc33.py:18:1: W293 blank line contains whitespace
+./tc33.py:23:1: E305 expected 2 blank lines after class or function definition, found 1
+./tc514.py:3:1: F401 'time' imported but unused
+./tc514.py:3:1: F401 're' imported but unused
+./tc514.py:3:16: E401 multiple imports on one line
+./tc514.py:5:1: E302 expected 2 blank lines, found 1
+./tc514.py:8:80: E501 line too long (90 > 79 characters)
+./tc514.py:10:1: W293 blank line contains whitespace
+./tc514.py:20:1: W293 blank line contains whitespace
+./tc514.py:25:1: E305 expected 2 blank lines after class or function definition, found 1
+./tc51.py:3:1: F401 'time' imported but unused
+./tc51.py:3:1: F401 're' imported but unused
+./tc51.py:3:16: E401 multiple imports on one line
+./tc51.py:5:1: E302 expected 2 blank lines, found 1
+./tc51.py:8:80: E501 line too long (90 > 79 characters)
+./tc51.py:10:1: W293 blank line contains whitespace
+./tc51.py:17:1: W293 blank line contains whitespace
+./tc51.py:22:1: E305 expected 2 blank lines after class or function definition, found 1
+./tc21.py:3:1: F401 'time' imported but unused
+./tc21.py:3:1: F401 're' imported but unused
+./tc21.py:3:16: E401 multiple imports on one line
+./tc21.py:5:1: E302 expected 2 blank lines, found 1
+./tc21.py:8:80: E501 line too long (90 > 79 characters)
+./tc21.py:10:1: W293 blank line contains whitespace
+./tc21.py:17:1: W293 blank line contains whitespace
+./tc21.py:22:1: E305 expected 2 blank lines after class or function definition, found 1
+./tc05.py:3:1: F401 'time' imported but unused
+./tc05.py:3:1: F401 're' imported but unused
+./tc05.py:3:16: E401 multiple imports on one line
+./tc05.py:5:1: E302 expected 2 blank lines, found 1
+./tc05.py:8:80: E501 line too long (90 > 79 characters)
+./tc05.py:10:1: W293 blank line contains whitespace
+./tc05.py:16:1: W293 blank line contains whitespace
+./tc05.py:21:1: E305 expected 2 blank lines after class or function definition, found 1
+./tc44.py:3:1: F401 'time' imported but unused
+./tc44.py:3:1: F401 're' imported but unused
+./tc44.py:3:16: E401 multiple imports on one line
+./tc44.py:5:1: E302 expected 2 blank lines, found 1
+./tc44.py:8:80: E501 line too long (90 > 79 characters)
+./tc44.py:10:1: W293 blank line contains whitespace
+./tc44.py:19:1: W293 blank line contains whitespace
+./tc44.py:24:1: E305 expected 2 blank lines after class or function definition, found 1
+./tc53.py:3:1: F401 'time' imported but unused
+./tc53.py:3:1: F401 're' imported but unused
+./tc53.py:3:16: E401 multiple imports on one line
+./tc53.py:5:1: E302 expected 2 blank lines, found 1
+./tc53.py:8:80: E501 line too long (90 > 79 characters)
+./tc53.py:10:1: W293 blank line contains whitespace
+./tc53.py:17:1: W293 blank line contains whitespace
+./tc53.py:22:1: E305 expected 2 blank lines after class or function definition, found 1
+./tc58.py:3:1: F401 'time' imported but unused
+./tc58.py:3:1: F401 're' imported but unused
+./tc58.py:3:16: E401 multiple imports on one line
+./tc58.py:5:1: E302 expected 2 blank lines, found 1
+./tc58.py:8:80: E501 line too long (90 > 79 characters)
+./tc58.py:10:1: W293 blank line contains whitespace
+./tc58.py:21:1: W293 blank line contains whitespace
+./tc58.py:26:1: E305 expected 2 blank lines after class or function definition, found 1
+./tc22.py:3:1: F401 'time' imported but unused
+./tc22.py:3:1: F401 're' imported but unused
+./tc22.py:3:16: E401 multiple imports on one line
+./tc22.py:5:1: E302 expected 2 blank lines, found 1
+./tc22.py:8:80: E501 line too long (90 > 79 characters)
+./tc22.py:10:1: W293 blank line contains whitespace
+./tc22.py:17:1: W293 blank line contains whitespace
+./tc22.py:22:1: E305 expected 2 blank lines after class or function definition, found 1
+./tc24.py:3:1: F401 'time' imported but unused
+./tc24.py:3:1: F401 're' imported but unused
+./tc24.py:3:16: E401 multiple imports on one line
+./tc24.py:5:1: E302 expected 2 blank lines, found 1
+./tc24.py:8:80: E501 line too long (90 > 79 characters)
+./tc24.py:10:1: W293 blank line contains whitespace
+./tc24.py:17:1: W293 blank line contains whitespace
+./tc24.py:22:1: E305 expected 2 blank lines after class or function definition, found 1
+./tc57.py:3:1: F401 'time' imported but unused
+./tc57.py:3:1: F401 're' imported but unused
+./tc57.py:3:16: E401 multiple imports on one line
+./tc57.py:5:1: E302 expected 2 blank lines, found 1
+./tc57.py:8:80: E501 line too long (90 > 79 characters)
+./tc57.py:10:1: W293 blank line contains whitespace
+./tc57.py:23:1: W293 blank line contains whitespace
+./tc57.py:28:1: E305 expected 2 blank lines after class or function definition, found 1
+./tc43.py:3:1: F401 'time' imported but unused
+./tc43.py:3:1: F401 're' imported but unused
+./tc43.py:3:16: E401 multiple imports on one line
+./tc43.py:5:1: E302 expected 2 blank lines, found 1
+./tc43.py:8:80: E501 line too long (90 > 79 characters)
+./tc43.py:10:1: W293 blank line contains whitespace
+./tc43.py:19:1: W293 blank line contains whitespace
+./tc43.py:24:1: E305 expected 2 blank lines after class or function definition, found 1
+./tc56.py:3:1: F401 'time' imported but unused
+./tc56.py:3:1: F401 're' imported but unused
+./tc56.py:3:16: E401 multiple imports on one line
+./tc56.py:5:1: E302 expected 2 blank lines, found 1
+./tc56.py:8:80: E501 line too long (90 > 79 characters)
+./tc56.py:10:1: W293 blank line contains whitespace
+./tc56.py:19:1: W293 blank line contains whitespace
+./tc56.py:24:1: E305 expected 2 blank lines after class or function definition, found 1
+./tc52.py:3:1: F401 'time' imported but unused
+./tc52.py:3:1: F401 're' imported but unused
+./tc52.py:3:16: E401 multiple imports on one line
+./tc52.py:5:1: E302 expected 2 blank lines, found 1
+./tc52.py:8:80: E501 line too long (90 > 79 characters)
+./tc52.py:10:1: W293 blank line contains whitespace
+./tc52.py:17:1: W293 blank line contains whitespace
+./tc52.py:22:1: E305 expected 2 blank lines after class or function definition, found 1
+./tc01.py:3:1: F401 'time' imported but unused
+./tc01.py:3:1: F401 're' imported but unused
+./tc01.py:3:16: E401 multiple imports on one line
+./tc01.py:5:1: E302 expected 2 blank lines, found 1
+./tc01.py:8:80: E501 line too long (90 > 79 characters)
+./tc01.py:10:1: W293 blank line contains whitespace
+./tc01.py:18:1: W293 blank line contains whitespace
+./tc01.py:23:1: E305 expected 2 blank lines after class or function definition, found 1
+./tc03.py:3:1: F401 'time' imported but unused
+./tc03.py:3:1: F401 're' imported but unused
+./tc03.py:3:16: E401 multiple imports on one line
+./tc03.py:5:1: E302 expected 2 blank lines, found 1
+./tc03.py:8:80: E501 line too long (90 > 79 characters)
+./tc03.py:10:1: W293 blank line contains whitespace
+./tc03.py:16:1: W293 blank line contains whitespace
+./tc03.py:21:1: E305 expected 2 blank lines after class or function definition, found 1
+./tc04.py:3:1: F401 'time' imported but unused
+./tc04.py:3:1: F401 're' imported but unused
+./tc04.py:3:16: E401 multiple imports on one line
+./tc04.py:5:1: E302 expected 2 blank lines, found 1
+./tc04.py:8:80: E501 line too long (90 > 79 characters)
+./tc04.py:10:1: W293 blank line contains whitespace
+./tc04.py:17:1: W293 blank line contains whitespace
+./tc04.py:22:1: E305 expected 2 blank lines after class or function definition, found 1
