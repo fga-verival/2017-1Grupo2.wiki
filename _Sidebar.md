@@ -13,7 +13,7 @@
 
 ## Revisão Teórica
 
-* [Qualidade de Software](https://github.com/fga-verival/2017-1Grupo2/wiki/Qualidade-de-Software)
+* [Escolha de Métricas](https://github.com/fga-verival/2017-1Grupo2/wiki/Escolha-de-M%C3%A9tricas)
 * [Justificativa da Ferramenta]()
 
 ## Planejamento
