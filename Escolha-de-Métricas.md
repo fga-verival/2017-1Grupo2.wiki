@@ -24,6 +24,6 @@
 
 [5]. ISO/IEC 14764. Information Technology: Software Maintenace. First Edition. International Standards: 1999.
 
-[].
+[6]. ISO/IEC 25023. Systems and software engineering: Systems and software Quality Requirements and Evaluation (SQuaRE), Measurement of system and software product quality. International Standards: 2011.
 
 [].
