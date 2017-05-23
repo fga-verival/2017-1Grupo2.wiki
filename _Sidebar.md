@@ -11,15 +11,11 @@
 
 # Pesquisa Final
 
-## Revisão Teórica
-
-* [Escolha de Métricas](https://github.com/fga-verival/2017-1Grupo2/wiki/Escolha-de-M%C3%A9tricas)
-* [Justificativa da Ferramenta]()
-
 ## Planejamento
 
 * [Plano](https://github.com/fga-verival/2017-1Grupo2/wiki/pesquisa)
 * [Processo](https://github.com/fga-verival/2017-1Grupo2/wiki/modelagem-do-processo)
+* [Escolha de Métricas](https://github.com/fga-verival/2017-1Grupo2/wiki/Escolha-de-M%C3%A9tricas)
 * [GQM](https://github.com/fga-verival/2017-1Grupo2/wiki/GQM)
 
 ## Execução
