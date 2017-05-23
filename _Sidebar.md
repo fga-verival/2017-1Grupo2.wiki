@@ -11,11 +11,15 @@
 
 # Pesquisa Final
 
+## Revisão Teórica
+
+* [Qualidade de Software](https://github.com/fga-verival/2017-1Grupo2/wiki/Qualidade-de-Software)
+* [Justificativa da Ferramenta]()
+
 ## Planejamento
 
 * [Plano](https://github.com/fga-verival/2017-1Grupo2/wiki/pesquisa)
 * [Processo](https://github.com/fga-verival/2017-1Grupo2/wiki/modelagem-do-processo)
-* [Referencial Teórico das Métricas](https://github.com/fga-verival/2017-1Grupo2/wiki/Referencial-Te%C3%B3rico-M%C3%A9tricas)
 * [GQM](https://github.com/fga-verival/2017-1Grupo2/wiki/GQM)
 
 ## Execução
