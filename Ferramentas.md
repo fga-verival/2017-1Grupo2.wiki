@@ -7,6 +7,7 @@ As atividades do processo consistem basicamente em: <br>
 **Pesquisar Ferramentas:** consiste em pesquisar ferramentas para testes de aceitação utilizadas no python web (django python) por sua comunidade.<br>
 **Listar Ferramentas:** identificar as ferramentas encontradas na pesquisa.<br>
 **Analisar Ferramentas:** fazer uma análise sobre as principais ferramentas.<br>
+**Testar Ferramentas:** testar as melhores ferramentas analisadas. <br>
 **Escolher e justificar a escolha:** escolher a ferramenta e justificar sua escolha, elucidando o motivo dela ser mais adequada para o projeto em questão.<br>
 
 ## Análise das Ferramentas
