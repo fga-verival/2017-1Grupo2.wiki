@@ -35,8 +35,21 @@ Feature: Logged in page
         Then I see my username printed
 ```
 ## Escolha da ferramenta
-O Selenium foi a ferramenta escolhida por além de ter suporte por vários browser, (Opera, Safari, Chrome, IE 6, 7, 8 e Mozilla Firefox), suportar várias linguagens de programação (Python, Pearl, Ruby, PHP, C# e Java), podendo ser escrito em uma linguagem e ser transportada para outra linguagem sem fazer alterações no script, ser software livre, ele também tem uma comunidade de desenvolvedores muito dinâmica que é apoiada pelo Google. Esse último fator foi essencial para a escolha da ferramenta, pois quando uma ferramenta é apoiada por uma grande empresa como o Google, ela tem uma maior prosperidade no mercado. Além das justificativas alucidadas acima o principal motiva para a escolha do Selenium foi a fato da ferramenta gerar parte dos testes de forma automatizada e o mais importantes, com qualidade consideravel. Isso ajuda bastante o time de desenvolvimento pois os testes "repetitivos" e cansativos de serem feitos não são mais um problema para o equipe que agora pode dedicar um tempo maior para o desenvolvimento de funcionalidades, e/ou outros tipos de testes. Isso implica em uma vantagem considerável contra o tempo, que é o maior obstáculo para a emtrega completa do produto ao final do semestre.
 
+Após a execução do processo, a ferramenta escolhida foi:
+
+* **Selenium**
+
+O Selenium foi a ferramenta escolhida pois:
+* Tem suporte por vários browsers (Opera, Safari, Chrome, IE 6, 7, 8 e Mozilla Firefox);
+
+* Da suporte para várias linguagens de programação (Python, Pearl, Ruby, PHP, C# e Java);
+
+* É software livre;
+
+* Possui uma comunidade de desenvolvedores muito dinâmica que é apoiada pelo Google.
+
+Esse último fator foi essencial para a escolha da ferramenta, pois uma ferramenta é apoiada por uma grande empresa como o Google, ela normalmente tem prosperidade no mercado. Além das justificativas alucidadas acima outro motivo para a escolha do Selenium foi a fato da ferramenta gerar parte dos testes de forma automatizada, com a utilização da **Selenium IDE**. Isso ajuda bastante o time de desenvolvimento pois agiliza a execução dos testes de aceitação automatizados. Isso implica em uma vantagem considerável contra o tempo.
 
 ## Referências
 
