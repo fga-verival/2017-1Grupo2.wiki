@@ -1,33 +1,14 @@
 ## Modelagem do processo
 
-![Processo](images/processo.jpg)
+O processo a seguir mostra as atividades que serão executadas durante todo o trabalho, abragendo a o **planejamento**, **Execução** e **Análise**.
+
+![Processo](images/processo_verival.png)
 
 ## Descrição das atividades
 
-O processo seguido pela equipe da disciplina de Verificação e Validação de Software é divido em 3 principais fases sendo estas: planejamento, coleta de dados e análise.
+Cada atividade do processo está descrita neste documento:
 
 ### Planejamento
-#### Atividade: Levantar ferramentas
-- **Descrição:** Responsável por levantar as ferramentas de automatização de teste de aceitação. 
-- **Artefato de entrada:** Contexto
-- **Artefato de saída:** Ferramentas 
-- **Responsáveis:** Membros da equipe de Verificação e Validação de Software
-
-#### Atividade: Definir parâmetros de comparação
-- **Descrição:** Responsável por definir os parâmetros para comparação das ferramentas. Será realizado uma reunião com os membros da equipe da disciplina de Verificação e Validação de Software.
-- **Artefato de entrada:** Ferramentas
-- **Artefato de saída:** Parâmetros
-
-#### Atividade: Avaliar Ferramentas
-- **Descrição:** Responsável por avaliar as ferramentas com base nos parâmetros estabelecidos.
-- **Artefato de entrada:** Parâmetros
-- **Artefato de saída:** Ferramentas avaliadas
-
-#### Atividade: Escolher ferramentas
-- **Descrição:** Responsável responsável por analisar os dados obtidos e escolher qual ferramenta se portou melhor em relação aos parâmetros.
-- **Artefato de entrada:** Ferramentas avaliadas
-- **Artefato de saída:** Ferramenta
-
 #### Atividade: Definir instrumentos de revisões técnicas formais
 - **Descrição:** Responsável por definir os instrumentos de revisões técnicas formais mais se adequam ao contexto. Será realizado uma reunião com os membros da equipe da disciplina de Verificação e Validação de Software.
 - **Artefato de entrada:** Ferramenta
@@ -45,18 +26,18 @@ O processo seguido pela equipe da disciplina de Verificação e Validação de S
 - **Artefato de saída:** Testes de aceitação
 
 #### Atividade: Executar testes de aceitação automatizados
-- **Descrição:** Responsável por validar se os testes estão passando com base no resultado gerado pela ferramenta. 
+- **Descrição:** Responsável por validar se os testes estão passando com base no resultado gerado pela ferramenta.
 - **Artefato de entrada:** Testes de aceitação
 - **Artefato de saída:** Resultado dos testes de aceitação
 
 #### Atividade: Aplicar revisões técnicas formais nos resultados
 - **Descrição:** Responsável por aplicar as revisões técnicas formais nos resultados gerados pela ferramenta.  
 - **Artefato de entrada:** Resultados dos testes de aceitação
-- **Artefato de saída:** Resultados das revisões técnicas formais 
+- **Artefato de saída:** Resultados das revisões técnicas formais
 
 #### Atividade: Gerar relatório da aplicação das revisões técnicas formais
 - **Descrição:** Responsável por gerar o relatório da aplicação das revisões técnicas formais.
-- **Artefato de entrada:** Resultados das revisões técnicas formais 
+- **Artefato de entrada:** Resultados das revisões técnicas formais
 - **Artefato de saída:** Relatório de resultados das revisões técnicas
 
 ### Análise
