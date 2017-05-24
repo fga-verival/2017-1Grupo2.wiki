@@ -5,6 +5,9 @@
 [2. Testes de Aceitação automatizados](#3-testes-de-aceitação-automatizados) 
 
 [3. Checklist](#4-checklist) 
+* [ ] O código gerado pela ferramenta condiz com os passos determinados na interface da mesma.
+* [ ] O código gerado pela ferramenta realmente testa a funcionalidade, ou seja, o retorno do teste feito pela ferramenta e o mesmo do esperado.
+* [ ] O código gerado pela ferramenta e de boa leitura, ou seja, o programador consegue entender o que foi gerado.
 
 [4. Planejamentos Futuros](#5-planejamentos-futuros) 
 
