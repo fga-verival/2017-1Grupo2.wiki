@@ -229,11 +229,11 @@ Seguindo a proposta citada acima, o relatório esperado deve seguir o template a
 
 ## 10. Referências 
 
-BERNARDO, Paulo C; KON, Fabio. A Importância dos Testes Automatizados. Engenharia de Software Magazine, volume 1, p54-57. 2008. Disponível em:  <https://www.ime.usp.br/~kon/papers/EngSoftMagazine-IntroducaoTestes.pdf>. Acesso em: 16 de abril de 2017.
+BERNARDO, Paulo C; KON, Fabio. A Importância dos Testes Automatizados. Engenharia de Software Magazine, volume 1, p54-57. 2008. Disponível em:  [ime](https://www.ime.usp.br/~kon/papers/EngSoftMagazine-IntroducaoTestes.pdf). Acesso em: 16 de abril de 2017.
 
 PRESSMAN, Roger S. Engenharia de Software, 6ª ed. Editora MCGrawHill: Porto Alegre, 2010.
 
-FILHO, José I. Ferreira; DA SILVA, Olissea Artiaga. Desenvolvimento Orientado a Testes de Aceitação. Pontifícia Universidade Católica de Goiás: Goiânia, 2010. Disponível em: <http://www.cpgls.pucgoias.edu.br/7mostra/Artigos/AGRARIAS%20EXATAS%20E%20DA%20TERRA/Desenvolvimento%20Orientado%20a%20Testes%20de%20Aceita%C3%A7%C3%A3o.pdf>. Acesso em: 16 de Abril de 2017.
+FILHO, José I. Ferreira; DA SILVA, Olissea Artiaga. Desenvolvimento Orientado a Testes de Aceitação. Pontifícia Universidade Católica de Goiás: Goiânia, 2010. Disponível em: (cpgls)[http://www.cpgls.pucgoias.edu.br/7mostra/Artigos/AGRARIAS%20EXATAS%20E%20DA%20TERRA/Desenvolvimento%20Orientado%20a%20Testes%20de%20Aceita%C3%A7%C3%A3o.pdf]. Acesso em: 16 de Abril de 2017.
 
 THIOLLENT, Michel. Metodologia da pesquisa-ação. Coleção “Temas básicos de …”. Editora Cortez. 2ª Edição (1986).
 
