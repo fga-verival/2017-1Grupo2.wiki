@@ -1,22 +1,22 @@
-# Introdução
+# 1. Introdução
 
-# Referencial Teórico
+# 2. Referencial Teórico
 
-## Qualidade Interna
+## 2.1 Qualidade Interna
 
-## Qualidade Externa
+## 2.2 Qualidade Externa
 
-## Testes de Aceitação
+## 2.3 Testes de Aceitação
 
-## Validação dos Requisitos
+## 2.4 Validação dos Requisitos
 
-# Métricas
+# 3. Métricas
 
 **Todas as métricas tem como referência o guia de padronização internacional (ISO/IEC 25023, 2011).**
 
-## Adaptabilidade
+## 3.1 Adaptabilidade
 
-### Adaptabilidade ao Ambiente de Hardware
+### 3.1.1 Adaptabilidade ao Ambiente de Hardware
 
 **Descrição:** Consiste em observar se um sistema de Software é capaz de se adaptar a um ambiente de software.
 
@@ -28,7 +28,7 @@ B = (Número total de funções que foram testadas).
 
 **Foco de Medição/Qualidade:** Externa/Interna.
 
-### Adaptabilidade ao Ambiente de Software
+### 3.1.2 Adaptabilidade ao Ambiente de Software
 
 **Descrição:** Consiste em observar se um sistema é suficientemente capaz de se adaptar ao ambitente de software.
 
@@ -40,7 +40,7 @@ B = (Número total de funções que foram testadas).
 
 **Foco de Medição/Qualidade:** Externa/Interna.
 
-### Adaptabilidade ao Ambiente Organizacional
+### 3.1.3 Adaptabilidade ao Ambiente Organizacional
 
 **Descrição:** Permite observar se um sistema de software é suficientemente capaz de se adaptar ao Ambiente operacional.
 
@@ -52,21 +52,18 @@ B = (Número total de funções que foram testadas).
 
 **Foco de Medição/Qualidade:** Externa/Interna.
 
-## Testabilidade
+## 3.2 Testabilidade
 
-### Integridade Funcional das Funções de Teste Incorporadas
+### 3.2.1 Integridade Funcional das Funções de Teste Incorporadas
 
 **Descrição:** Consiste em observar o quão completas são as funções de teste implementadas.
 
-**Variáveis:**
-
-A = (Número de funções de teste implementadas como especificação).
+**Variáveis:** A = (Número de funções de teste implementadas como especificação).
 B = (Número de funções de teste necessárias).
 
 **Tipo de Medida:** Quantidade / Quantidade.
 
 **Foco de Medição/Qualidade:** Interna.
-## 
 
 # Referências Biliográficas
 
