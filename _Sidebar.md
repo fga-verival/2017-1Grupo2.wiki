@@ -22,7 +22,7 @@
 
 ## Execução
 
-* [Execução](https://github.com/fga-verival/2017-1Grupo2/wiki/execucao)
+* [Execução](https://github.com/fga-verival/2017-1Grupo2/wiki/Execução)
 
 ## Artefatos
 
