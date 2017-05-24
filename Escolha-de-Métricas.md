@@ -12,6 +12,62 @@
 
 # Métricas
 
+**Todas as métricas tem como referência o guia de padronização internacional (ISO/IEC 25023, 2011).**
+
+## Adaptabilidade
+
+### Adaptabilidade ao Ambiente de Hardware
+
+**Descrição:** Consiste em observar se um sistema de Software é capaz de se adaptar a um ambiente de software.
+
+**Variáveis:** 
+A = (Número de funções operacionais cujas tarefas não foram concluídas ou não resultaram suficientes para atender os níveis adequados durante os testes operacionais combinados com hardware ambiental) . 
+B = (Número total de funções que foram testadas).
+
+**Tipo de Medida:** Quantidade / Quantidade.
+
+**Foco de Medição/Qualidade:** Externa/Interna.
+
+### Adaptabilidade ao Ambiente de Software
+
+**Descrição:** Consiste em observar se um sistema é suficientemente capaz de se adaptar ao ambitente de software.
+
+**Variáveis:** 
+A = (Número de funções operacionais cujas tarefas não foram concluídas ou não foram suficientes resultaram para atender o nível adequado durante testes operacionais combinados com software de sistema ou software de aplicação concorrente). 
+B = (Número total de funções que foram testadas).
+
+**Tipo de Medida:** Quantitade / Quantidade.
+
+**Foco de Medição/Qualidade:** Externa/Interna.
+
+### Adaptabilidade ao Ambiente Organizacional
+
+**Descrição:** Permite observar se um sistema de software é suficientemente capaz de se adaptar ao Ambiente operacional.
+
+**Variáveis:** 
+A = (O número de funções operadas em que as tarefas não foram concluídas ou insuficientes resultou em níveis adequados durante os testes operacionais com o ambiente de negócios do usuário). 
+B = (Número total de funções que foram testadas).
+
+**Tipo de Medida:** Quantitativa.
+
+**Foco de Medição/Qualidade:** Externa/Interna.
+
+## Testabilidade
+
+### Integridade Funcional das Funções de Teste Incorporadas
+
+**Descrição:** Consiste em observar o quão completas são as funções de teste implementadas.
+
+**Variáveis:**
+
+A = (Número de funções de teste implementadas como especificação).
+B = (Número de funções de teste necessárias).
+
+**Tipo de Medida:** Quantidade / Quantidade.
+
+**Foco de Medição/Qualidade:** Interna.
+## 
+
 # Referências Biliográficas
 
 [1]. WIEGERS, K. E. Software Requirements. Second Edition. Washington: Microsoft Press, 2009.
