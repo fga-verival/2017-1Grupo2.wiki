@@ -1,5 +1,9 @@
 # 1. Introdução
 
+<p align="justify">A Engenharia de Software, com o seu amadurecimento, necessita de técnicas, ferramentas e outros processos para garantir a qualidade do software ao longo de seu desenvolvimento, e este produto se torne resiliente. A Medição é utilizada no processo de desenvolvimento de software com o objetivo de buscar a qualidade do mesmo (ISO/IEC 14764, 1999).</p>
+
+<p align="justify">O processo de Verificação e Validação (V&V) de software dá suporte às organizações de Desenvolvimento a construir a qualidade de software durante o ciclo de vida do mesmo (SWEBOK, 2014). Atividades de V&V também auxiliam na avaliação de produtos e processos através do time (SWEBOK, 2014), uma das técnicas que podem ser utilizadas é a revisão formal. </p>
+
 # 2. Referencial Teórico
 
 ## 2.1 Qualidade Interna
@@ -73,7 +77,7 @@ B = (Número de funções de teste necessárias).
 
 [3]. NAIK, K.; PRIYADARSHI, T. Software Testing and Quality Assurance: Theory and Practice. 2nd Edition. New Jersey: Wiley, 2008.
 
-[4]. SWEBOK. Guide to the Software Engineering Body of Knowlegment. Version 3.0. IEEE Computer Society. Disponível em: <http://www4.ncsu.edu/~tjmenzie/cs510/pdf/SWEBOKv3.pdf>. Acesso em 22 de mai. 2017.
+[4]. SWEBOK. Guide to the Software Engineering Body of Knowlegment. Version 3.0. IEEE Computer Society: 2014. Disponível em: <http://www4.ncsu.edu/~tjmenzie/cs510/pdf/SWEBOKv3.pdf>. Acesso em 22 de mai. 2017.
 
 [5]. ISO/IEC 14764. Information Technology: Software Maintenace. First Edition. International Standards: 1999.
 
