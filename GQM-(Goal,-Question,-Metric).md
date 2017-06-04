@@ -22,9 +22,9 @@ O principal objetivo da medição no contexto de [Verificação e Validação] d
 | **Objetivo de Medição** | Garantir que os testes realizados na ferramenta Selenium vão se comportar da mesma forma, independente do hardware que são executados.|
 | **Fórmula** | **NoI / NoT**. NoI = (Número de funções operacionais cujas tarefas não foram concluídas ou não resultaram suficientes para atender os níveis adequados durante os testes operacionais combinados com hardware ambiental). NoT = (Número total de funções que foram testadas).|
 | **Escala de Medição** | Racional |
-| **Coleta** | Semanalmente (ou a cada Sprint realizada pela equipe de Gerência de Projetos e Portfólio |
-| **Análise** | A equipe de validação julga que um número razoável de testes que falhem estejam em torno de 10% levando em conta as diferenças de resoluções dos monitores, e que podem influenciar na |
-| **Meta** |  |
+| **Coleta** | <b>Responsável: </b>FULANO<br></br><b>Periodicidade ou Evento: </b>Semanalmente (ou a cada Sprint realizada pela equipe de Gerência de Projetos e Portfólio<br></br><b>Ferramenta: </b>Selenium;<br></br><b>Armazenamento: </b> Os dados da execução dos testes serão armazenados em uma planilha Excel disponível no Google Drive para os integrantes das Equipes de Verificação e Validação e também para a Equipe de Gerência de Projetos e Portfólio. |
+| **Análise** | <b>Responsável:</b> FULANO<br></br>A equipe de validação julga que um número razoável de testes que falhem estejam em torno de 10% levando em conta as diferenças de resoluções dos monitores, e que podem influenciar na aprovação destes testes pela ferramenta.</br> Portanto, se a razão **NoI / NoT** for _maior ou igual_ a 0.1, considera-se que a ferramenta não tem uma boa margem de adaptabilidade à diferentes hardwares, ou os testes não foram escritos corretamente. Se a razão **NoI / NoT** for _menor_ que 0.1, os testes se adaptam bem em diferentes configurações de hardware. |
+| **Meta** | Estabelecer uma razão de no máximo 0.1 (ou 10%) de testes que não funcionam em diferentes computadores com diferentes configurações de hardware. |
 
 
 ## Adaptabilidade ao Ambiente de Software
@@ -34,8 +34,8 @@ O principal objetivo da medição no contexto de [Verificação e Validação] d
 | **Objetivo de Medição** |  |
 | **Fórmula** |  |
 | **Escala de Medição** |  |
-| **Coleta** |  |
-| **Análise** |  |
+| **Coleta** | <b>Responsável: </b>FULANO<br></br><b>Periodicidade ou Evento: </b>Semanalmente (ou a cada Sprint realizada pela equipe de Gerência de Projetos e Portfólio<br></br><b>Ferramenta: </b>Selenium;<br></br><b>Armazenamento: </b> Os dados da execução dos testes serão armazenados em uma planilha Excel disponível no Google Drive para os integrantes das Equipes de Verificação e Validação e também para a Equipe de Gerência de Projetos e Portfólio. |
+| **Análise** | <b>Responsável:</b> FULANO<br></br> |
 | **Meta** |  |
 
 ## Adaptabilidade ao Ambiente Organizacional
@@ -45,8 +45,8 @@ O principal objetivo da medição no contexto de [Verificação e Validação] d
 | **Objetivo de Medição** |  |
 | **Fórmula** |  |
 | **Escala de Medição** |  |
-| **Coleta** |  |
-| **Análise** |  |
+| **Coleta** | <b>Responsável: </b>FULANO<br></br><b>Periodicidade ou Evento: </b>Semanalmente (ou a cada Sprint realizada pela equipe de Gerência de Projetos e Portfólio<br></br><b>Ferramenta: </b>Selenium;<br></br><b>Armazenamento: </b> Os dados da execução dos testes serão armazenados em uma planilha Excel disponível no Google Drive para os integrantes das Equipes de Verificação e Validação e também para a Equipe de Gerência de Projetos e Portfólio. |
+| **Análise** | <b>Responsável:</b> FULANO<br></br> |
 | **Meta** |  |
 
 ## Integridade Funcional das Funções de Teste Incorporadas
@@ -56,8 +56,8 @@ O principal objetivo da medição no contexto de [Verificação e Validação] d
 | **Objetivo de Medição** |  |
 | **Fórmula** |  |
 | **Escala de Medição** |  |
-| **Coleta** |  |
-| **Análise** |  |
+| **Coleta** | <b>Responsável: </b>FULANO<br></br><b>Periodicidade ou Evento: </b>Semanalmente (ou a cada Sprint realizada pela equipe de Gerência de Projetos e Portfólio<br></br><b>Ferramenta: </b>Selenium;<br></br><b>Armazenamento: </b> Os dados da execução dos testes serão armazenados em uma planilha Excel disponível no Google Drive para os integrantes das Equipes de Verificação e Validação e também para a Equipe de Gerência de Projetos e Portfólio. |
+| **Análise** | <b>Responsável:</b> FULANO<br></br> |
 | **Meta** |  |
 
 # Indicadores
