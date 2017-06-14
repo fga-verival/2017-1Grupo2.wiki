@@ -9,6 +9,10 @@
 * [MPS.BR](https://github.com/fga-verival/2017-1Grupo2/wiki/MPS.BR)
 * [Processo](https://github.com/fga-verival/2017-1Grupo2/wiki/Processo-Desenvolvido)
 
+## Teste de Software
+
+* [Relatório](https://github.com/fga-verival/2017-1Grupo2/wiki/relatorio-cruzada)
+
 # Pesquisa Final
 
 ## Planejamento
