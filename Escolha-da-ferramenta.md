@@ -55,22 +55,16 @@ Tal ponto foi alvo de discussão na <i>Malaysian Conference in Software Engineer
 
 ## Referências
 
-http://convergecom.com.br/tiinside/services/14/10/2016/5-ferramentas-de-automacao-de-testes-para-projetos-digitais/
+5 ferramentas de automação de testes para projetos digitais. TI Inside. Disponível em: <http://convergecom.com.br/tiinside/services/14/10/2016/5-ferramentas-de-automacao-de-testes-para-projetos-digitais/>. Acesso em: 20 Junho 2017.
 
-http://www.qualister.com.br/blog/automacao-de-testes-com-badboy-parte-1-introducao
+Introduction to Django Selenium Testing. Lincoln Loop. Disponível em: <https://lincolnloop.com/blog/introduction-django-selenium-testing/>. Acesso em: 20 Junho 2017.
 
-https://django-selenium.readthedocs.io/en/latest/
+BDD with Django - Behave or Lettuce. Reddit. Disponível em: <https://www.reddit.com/r/django/comments/1kfdie/bdd_with_django_behave_or_lettuce/>. Acesso em: 20 Junho 2017.
 
-https://lincolnloop.com/blog/introduction-django-selenium-testing/
+Comparison With Other Tools. Python Hosted. Disponível em: <https://pythonhosted.org/behave/comparison.html>. Acesso em: 20 Junho 2017.
 
-https://www.reddit.com/r/django/comments/1kfdie/bdd_with_django_behave_or_lettuce/
+BDD COM DJANGO E BEHAVE. Klauslaube. Disponível em: <http://klauslaube.com.br/2016/02/03/bdd-com-django-e-behave.html>. Acesso em: 20 Junho 2017.
 
-https://pythonhosted.org/behave/comparison.html
+Razak, Rosnisa, Agile testing with Selenium. 2011. Software Engineering (MySEC), 2011 5th Malaysian Conference in.
 
-http://klauslaube.com.br/2016/02/03/bdd-com-django-e-behave.html
-
-http://ieeexplore.ieee.org/abstract/document/6140672/
-
-https://books.google.com.br/books?hl=en&lr=&id=ORqxAgAAQBAJ&oi=fnd&pg=PT11&dq=selenium+webdriver&ots=wsSbtGr7u5&sig=b58laZJZf3qybHNNGPq7F8XtmzE#v=onepage&q=selenium%20webdriver&f=false
-
-AVASARALA, Satya. Selenium WebDriver Practical Guide. 2014.
+AVASARALA, S. Selenium WebDriver Practical Guide. Packt Publishing, 2014.
