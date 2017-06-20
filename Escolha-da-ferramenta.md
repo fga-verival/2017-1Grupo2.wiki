@@ -1,5 +1,5 @@
-# Processo de escolha das ferramentas
-Abaixo temos o processo definido pelo grupo para a escolha das ferramentas.
+## Processo de escolha da ferramenta
+Abaixo temos o processo definido pelo grupo para a escolha da ferramenta.
 
 ![Processo para escolha das ferramentas](images/processo_ferramentas_verival.png)
 
@@ -13,7 +13,7 @@ As atividades do processo consistem basicamente em: <br>
 ## Análise das Ferramentas
 De acordo com o objetivo proposto, foram pesquisadas ferramentas para realizar testes automatizados, de forma a avaliar sua viabilidade à ser aplicada no contexto do projeto, desenvolvido utilizando o framework Django. Dentre elas, já com as respectivas análises, podemos citar:
 
-1. **Selenium Web Driver** - O Selenium é uma ferramenta para automatização de teste de interface, tendo o apoio de alguns dos maiores fornecedores de navegadores, fazendo com que essa ferramenta seja uma parte nativa de navegadores. Ela suporta várias linguagens inclusive a linguagem python,  utilizada no projeto. Com ela é possível criar:
+1. **Selenium WebDriver** - O Selenium é uma ferramenta para automatização de teste de interface, tendo o apoio de alguns dos maiores fornecedores de navegadores, fazendo com que essa ferramenta seja uma parte nativa de navegadores. Ela suporta várias linguagens inclusive a linguagem python,  utilizada no projeto. Com ela é possível criar:
 Conjuntos de automação de regressão baseados em navegador e testes;
 Escalar e distribuir scripts em vários ambientes;
 Crie scripts rápidos de reprodução de erros;
@@ -38,18 +38,20 @@ Feature: Logged in page
 
 Após a execução do processo, a ferramenta escolhida foi:
 
-* **Selenium**
+* **Selenium WebDriver**
 
 O Selenium foi a ferramenta escolhida pois:
 * Tem suporte por vários browsers (Opera, Safari, Chrome, IE 6, 7, 8 e Mozilla Firefox);
 
-* Da suporte para várias linguagens de programação (Python, Pearl, Ruby, PHP, C# e Java);
+* Dá suporte para várias linguagens de programação (Python, Pearl, Ruby, PHP, C# e Java);
 
 * É software livre;
 
-* Possui uma comunidade de desenvolvedores muito dinâmica que é apoiada pelo Google.
+* Possui uma comunidade de desenvolvedores muito dinâmica e ativa que é apoiada pelo Google.
 
-Esse último fator foi essencial para a escolha da ferramenta, pois uma ferramenta é apoiada por uma grande empresa como o Google, ela normalmente tem prosperidade no mercado. Além das justificativas alucidadas acima outro motivo para a escolha do Selenium foi a fato da ferramenta gerar parte dos testes de forma automatizada, com a utilização da **Selenium IDE**. Isso ajuda bastante o time de desenvolvimento pois agiliza a execução dos testes de aceitação automatizados. Isso implica em uma vantagem considerável contra o tempo.
+Esse último fator foi essencial para a escolha da ferramenta, pois se uma ferramenta é apoiada por uma grande empresa, como o Google, ela normalmente tem prosperidade no mercado. Logo, encontram-se facilmente também referências, guias práticos, estudos de caso usando esta ferramenta.
+Além das justificativas elucidadas acima, outro motivo para a escolha do Selenium WebDriver foi o fato da ferramenta gerar parte dos testes de forma automatizada, com a utilização da **Selenium IDE**. Tal recurso ajuda bastante o time de desenvolvimento, pois agiliza a execução dos testes de aceitação automatizados. Isso implica em uma vantagem considerável em questão de tempo e consequentemente, na diminuição do custo. 
+Tal ponto foi alvo de discussão na <i>Malaysian Conference in Software Engineering (MySEC), 2011 5th</i> pelos autores Rosnisa Abdull Razak e Fairul Rizal Fahrurazi, engenheiros envolvidos com a qualidade e confiabilidade de produto. 
 
 ## Referências
 
@@ -66,3 +68,9 @@ https://www.reddit.com/r/django/comments/1kfdie/bdd_with_django_behave_or_lettuc
 https://pythonhosted.org/behave/comparison.html
 
 http://klauslaube.com.br/2016/02/03/bdd-com-django-e-behave.html
+
+http://ieeexplore.ieee.org/abstract/document/6140672/
+
+https://books.google.com.br/books?hl=en&lr=&id=ORqxAgAAQBAJ&oi=fnd&pg=PT11&dq=selenium+webdriver&ots=wsSbtGr7u5&sig=b58laZJZf3qybHNNGPq7F8XtmzE#v=onepage&q=selenium%20webdriver&f=false
+
+AVASARALA, Satya. Selenium WebDriver Practical Guide. 2014.
