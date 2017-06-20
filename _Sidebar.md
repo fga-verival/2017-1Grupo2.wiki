@@ -22,7 +22,7 @@
 * [Processo](https://github.com/fga-verival/2017-1Grupo2/wiki/modelagem-do-processo)
 * [Cronograma](https://github.com/fga-verival/2017-1Grupo2/wiki/Cronograma)
 * [Escolha de Métricas](https://github.com/fga-verival/2017-1Grupo2/wiki/Escolha-de-M%C3%A9tricas)
-* [Escolha da Ferramentas](https://github.com/fga-verival/2017-1Grupo2/wiki/ferramentas)
+* [Escolha da Ferramenta](https://github.com/fga-verival/2017-1Grupo2/wiki/ferramentas)
 * [GQM](https://github.com/fga-verival/2017-1Grupo2/wiki/GQM-(Goal,-Question,-Metric))
 
 ## Execução
