@@ -23,14 +23,16 @@ A implementação dos testes de aceitação foram feitos usando a ferramenta esc
 Os testes de aceitação foram feitos de acordo com a descrição e definição dos testes de aceitação manual feitos pela própria equipe de desenvolvimento do projeto. Estes testes podem ser encontrados na [Wiki](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Relat%C3%B3rio-de-Testes) do projeto original.
 
 ## 3. Checklist
+Os checklists foram dividos em 2 categorias: Os específicos e os gerais. Sendo os gerais, os itens que todas as funcionalidades devem atender. E os específicos, os itens que somente a funcionalidade deve atender. Esse é representado por passos a passos do que deve ser feito.
+
+### Checklist Geral
 * [ ] O código gerado pela ferramenta condiz com os passos determinados na interface da mesma.
 * [ ] O código gerado pela ferramenta realmente testa a funcionalidade, ou seja, o retorno do teste feito pela ferramenta e o mesmo do esperado.
 * [ ] O código gerado pela ferramenta é de boa qualidade, ou seja, utiliza de boas técnicas de programação.
-* [ ] O sistema de software é capaz de se adaptar ao ambiente de hardware?
-* [ ] O sistema de software é capaz de se adaptar ao ambiente de software?
-* [ ] O sistema de software é capaz de se adaptar ao ambiente operacional?
-* [ ] As funções de teste implementadas são completas?
 
+### Checklist Específicos
+
+Encontram se na página de cada relatório de checklist.
 ## 4. Planejamentos Futuros
 
 De acordo com as métricas definidas, checklist definido e dados coletados do projeto, após o ponto de controle a equipe vai focar em finalizar a coleta de informações do projeto, e também interpretar todas essas informações para garantir que a pesquisa-ação alcance seu objetivo.
