@@ -22,4 +22,4 @@ O teste desta funcionalidade foi feito de forma fácil com o auxilio da ferramen
 
 ## Conclusão de analise da funcionalidade
 
-A ferramenta *Selenium* é de muita qualidade e realmente facilita imensamente a criação de testes de aceitação. Porém apenas utilizar o código gerado não é suficiente para testar a aplicação, necessário ter conhecimento de testes e do código gerado para corrigir erros de comportamento, duplicação de código, qualidade de código e erro em urls.
+A ferramenta *Selenium* é de muita qualidade e realmente facilita a criação de testes de aceitação. Porém apenas utilizar o código gerado não é suficiente para testar a aplicação, é necessário ter conhecimento de testes e do código gerado para corrigir erros de comportamento, duplicação de código, qualidade de código e erro em urls.
