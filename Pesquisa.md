@@ -1,15 +1,14 @@
 ## Sumário
 
-[1. Tema](#1-tema)  
-[2. Problema](#2-problema)  
-[3. Metodologia](#3-metodologia)   
-[4. Objetivos](#4-objetivos)  
-[5. Questões de pesquisa](#5-quest%C3%B5es-de-pesquisa)  
-[6. Referencial teórico](#6-referencial-te%C3%B3rico)  
-[7. Proposta de solução](#7-proposta-de-solu%C3%A7%C3%A3o)   
-[8. Artefatos](#8-artefatos)   
-[9. Geração dos artefatos](#9-gera%C3%A7%C3%A3o-dos-artefatos)     
-[10. Referências](#10-referências)    
+[1. Introdução](#1-tema)  
+[2. Metodologia](#3-metodologia)   
+[3. Objetivos](#4-objetivos)  
+[4. Questões de pesquisa](#5-quest%C3%B5es-de-pesquisa)  
+[5. Referencial teórico](#6-referencial-te%C3%B3rico)  
+[6. Proposta de solução](#7-proposta-de-solu%C3%A7%C3%A3o)   
+[7. Artefatos](#8-artefatos)   
+[8. Geração dos artefatos](#9-gera%C3%A7%C3%A3o-dos-artefatos)     
+[9. Referências](#10-referências)    
 
 --------
 
@@ -48,7 +47,23 @@
 
 <p align="justify">Levando em conta a forma como estão relacionados pesquisadores (Ver&Val), orientadores (GPP) e pesquisados (MDS), entende-se que uma boa abordagem de pesquisa seja a pesquisa ação. Esse envolvimento das partes pode possibilitar melhores resultados para os objetivos das partes envolvidas.
 
-### 3.2. Papéis
+### 3.2 Objetivos
+
+#### 3.2.1 Objetivo geral
+<p align="justify"> O objetivo geral da pesquisa é atestar se determinada ferramenta de automatização de testes de aceitação consegue gerar resultados significativos para validar se determinada funcionalidade do sistema está de acordo com o desejado, ou seja, se o testes gerados automaticamente realmente testam a funcionalidade.
+
+<p align="justify"> Para atingir este objetivo será utilizado como parâmetro de comparação a técnica de revisões formais, na qual, analisaremos os resultados gerados tanto pela ferramenta quanto pela técnica de revisão. A partir dessas responderemos a seguintes questões levantadas no tópico seguinte para analisarmos o resultado gerado pela ferramenta e o resultado gerado pela técnica de revisão.
+
+#### 3.2.2 Objetivo específicos
+<p align="justify">Levantar possíveis ferramentas de teste de aceitação para a pesquisa
+Levantar parâmetros para comparar as ferramentas de **teste de aceitação**
+Averiguar a mais indica para a aplicação selecionada, no caso a plataforma de jogos
+Definir a atuação das revisões técnicas formais na validação dos resultados da ferramenta
+Escolher os mecanismos de revisões técnicas formais
+Aplicação das revisões técnicas formais no resultado gerado pela ferramenta
+Verificar se o mecanismos (checklist) escolhidos se adequaram para a validação dos resultados da ferramenta.
+
+### 3.3. Papéis
 
 <p align="justify">Em nossa pesquisa-ação utilizaremos dos recursos de 3 papéis. Sendo esses:
 
@@ -60,23 +75,7 @@
 
 <p align="justify">Os papéis de pesquisador e testador serão executados pelos membros da equipe de alunos da disciplina de Verificação e Validação de Software. A equipe de testadores será constituída também dos membros da disciplina de Metodologias de Desenvolvimento de Software. Enquanto, o papel de orientador será executado pelo professor e monitor da disciplina.
 
-## 4. Objetivos
-
-### 4.1 Objetivo geral
-<p align="justify"> O objetivo geral da pesquisa é atestar se determinada ferramenta de automatização de testes de aceitação consegue gerar resultados significativos para validar se determinada funcionalidade do sistema está de acordo com o desejado, ou seja, se o testes gerados automaticamente realmente testam a funcionalidade.
-
-<p align="justify"> Para atingir este objetivo será utilizado como parâmetro de comparação a técnica de revisões formais, na qual, analisaremos os resultados gerados tanto pela ferramenta quanto pela técnica de revisão. A partir dessas responderemos a seguintes questões levantadas no tópico seguinte para analisarmos o resultado gerado pela ferramenta e o resultado gerado pela técnica de revisão.
-
-### 4.2 Objetivo específicos
-<p align="justify">Levantar possíveis ferramentas de teste de aceitação para a pesquisa
-Levantar parâmetros para comparar as ferramentas de **teste de aceitação**
-Averiguar a mais indica para a aplicação selecionada, no caso a plataforma de jogos
-Definir a atuação das revisões técnicas formais na validação dos resultados da ferramenta
-Escolher os mecanismos de revisões técnicas formais
-Aplicação das revisões técnicas formais no resultado gerado pela ferramenta
-Verificar se o mecanismos (checklist) escolhidos se adequaram para a validação dos resultados da ferramenta
-
-## 5. Questões de pesquisa
+## 4. Questões de pesquisa
 
 1. **É possível garantir que uma funcionalidade está validada com o resultado de uma ferramenta de teste de aceitação automatizado?**
 
@@ -87,7 +86,7 @@ Verificar se o mecanismos (checklist) escolhidos se adequaram para a validação
 A Validação de uma ferramenta de automatização de testes de aceitação gera resultados "significativos" para o que se é esperado utilizando mecanismos de revisões de técnicas formais.
 
 
-## 6. Referencial teórico
+## 5. Referencial teórico
 
 <p align="justify"> A forma convencional em que são desenvolvidos os softwares, em sua grande maioria, resume-se em estudar o problema, pensar em sua solução e posteriormente implementá-la (BERNARDO; KON, 2008). Com o passar dos anos e surgimento de novas metodologias de desenvolvimento notou-se um avanço na forma de desenvolver os softwares (na metodologia ágil com o uso cada vez mais frequente de vários tipos de testes), bem como garantir a qualidade deste sistema - com a presença do cliente, programadores, gerentes e equipe de homologação (BERNARDO; KON, 2008).
 
@@ -99,7 +98,7 @@ A Validação de uma ferramenta de automatização de testes de aceitação gera
 
 <p align="justify"> Além disso, uma área da Engenharia de Software, também conhecida como Verificação e Validação, preocupa-se em revisar processos e artefatos inerentes ao desenvolvimento de software (PRESSMAN, 2010). Uma das técnicas, conhecida como Revisão Técnica Formal (RTF) é uma atividade de garantia de qualidade de software realizada por engenheiros de software e outros profissionais. Seu objetivo limita-se a perceber erros de implementação de software, verificar se o software satisfaz seus requisitos, garantir a padronização, desenvolvimento uniforme e tornar projetos mais administráveis (PRESSMAN, 2010).
 
-## 7. Proposta de solução
+## 6. Proposta de solução
 
 <p align="justify"> A fim de conseguir discorrer sobre o problema para chegar a resposta às questões elencadas, um possível caminho seria reunir dados de sistemas que utilizaram ferramentas automatizadas nos testes de aceitação. E a partir desses dados, aplicar alguma técnica para comprovar a efetividade da ferramenta. Entretanto, isso não abrangeria o outro aspecto do problema levantado, que é a utilização de revisões técnicas formais. 
 
@@ -120,12 +119,12 @@ A Validação de uma ferramenta de automatização de testes de aceitação gera
 5. Por fim, será elaborado um relatório com a execução e a conclusão a respeito dos questionamentos levantados.
 
 
-## 8. Artefatos
+## 7. Artefatos
 
 Foi dividido os artefatos que serão gerados em duas realidades diferentes. A primeira, abrange ferramentas, onde para fazer toda a verificação e validação de testes de aceitação de um software, será utilizado uma ferramenta que possa de certa forma “navegar" entre o sistema, garantindo ou não objetivos baseados em regras e/ou requisitos associados à uma ação do usuário. A segunda, abrange a fase das revisões técnicas formais, onde se irá avaliar, inspecionar e obter uma afirmação se os resultados da ferramenta é correto ou não.
 
 
-### 8.1. Artefatos da Ferramenta
+### 7.1. Artefatos da Ferramenta
 
 <p align="justify"> As ferramentas partem do princípio que deverão existir reações satisfatórias para determinadas ações no comportamento do software, como por exemplo, o sucesso em um redirecionamento a partir de um botão clicado, a validação de um formulário, se o pagamento de um produto foi confirmado, se o produto foi adicionado ao carrinho corretamente, etc. Com isso, existe etapas para que um usuário percorra para atingir aquele objetivo. As ferramentas foram construídas em volta desse cenário, onde o artefato gerado envolve:
 
@@ -143,11 +142,11 @@ Foi dividido os artefatos que serão gerados em duas realidades diferentes. A pr
 * Tempo de resposta do sistema.
 * Organização separado por cenário de forma facilmente lida.
 
-### 8.2. Artefatos da Revisão Técnica Formal
+### 7.2. Artefatos da Revisão Técnica Formal
 
 <p align="justify"> A revisão técnica, neste caso, tem um objetivo claro de analisar o artefato gerado pela ferramenta. Acredita-se que podem existir uma grande quantidade de casos e possíveis caminhos em cada cenário analisado. Sendo assim, foi definido dois artefatos para a execução da revisão. A primeira, é uma checklist categorizada, e a segunda, um relatório.
 
-#### 8.2.1. Checklist Categorizada
+#### 7.2.1. Checklist Categorizada
 
 <p align="justify"> A checklist categorizada listará de forma completa os objetivos, possíveis acertos, possíveis erros e casos de fluxos de exceções que podem não ser agregados por uma ferramenta. Ela será categorizada de uma forma que abrange cada feature ou cenário a ser analisado de forma individual, pois cada um tem seu fluxo diferente. Ou seja, será formado uma grande checklist, que será um conjunto de checklists objetivas e claras para que podemos sentir confortável em concluir a nossa análise.
 
@@ -156,17 +155,17 @@ Foi dividido os artefatos que serão gerados em duas realidades diferentes. A pr
 <p align="justify"> Caso haja necessidade de abranger pontos que podem ser comuns em diversos cenários ou features, terá uma parte da checklist com sua titulação devida que terá esses itens descritos. Esses itens, mesmo que universais, serão analisadas diversas vezes de acordo com cada item, pois os resultados podem ser diferentes, mesmo que inputs e outputs sejam parecidos ou até iguais.
 
 
-#### 8.2.2. Relatório
+#### 7.2.2. Relatório
 
 <p align="justify"> Com a escolha bem definida da ferramenta, e com uma checklist bem definida acerca de todos os fluxos e pontos abordados por cada cenário, a revisão será efetuada separadamente. Para finalizar, todos os resultados gerados serão abordados em um relatório geral. Esse artefato é importante para mostrar as métricas colhidas, e se os objetivos da checklist foram alcançados, além de comparações e afirmações.
 
 <p align="justify"> Como a checklist foi categorizada, o relatório mostrará os resultados separados por cenário. E então, ao final da análise de todo seu contexto, terá os resultados e um relatório de forma completa e geral, colocando na balança todas as comparações efetuadas de acordo com a ferramenta, e a revisão da checklist. No final do relatório, será dado uma conclusão final acerca de todo o projeto e se os testes cobertos pela ferramenta realmente cobriram os objetivos cuidadosamente elaborados pela checklist.
 
-## 9. Geração dos artefatos
+## 8. Geração dos artefatos
 
 <p align="justify"> Como resultado de todo o trabalho elucidado acima, a pesquisa tem como proposta entregar os artefatos listados anteriormente, checklist e relatório. Cada artefato será confeccionado seguindo o seu respectivo processo.
 
-### 9.1. Processo do Checklist
+### 8.1. Processo do Checklist
 
 <p align="justify"> O checklist é criado individualmente para cada cenário, considerando que uma feature possui vários cenários (fluxo principal, fluxos alternativos e fluxos de exceção). Cada cenário é escrito com o objetivo de descrever um passo a passo de uma das etapas da funcionalidade em questão, assim a checklist de um cenário deve ser elaborada de forma que seja correspondente à esses objetivos. 
 
@@ -198,7 +197,7 @@ Exemplo:
 
 <p align="justify"> Como podemos ver o exemplo acima é um checklist voltado completamente para o usuário em relação a feature, ou seja, se o passo a passo de cada cenário atende as expectativas do usuário de forma tal que ele consiga alcançar o seu objetivo final (no exemplo acima o objetivo é realizar o login).
 
-### 9.2. Processo do Relatório
+### 8.2. Processo do Relatório
 
 <p align="justify"> O relatório é o artefato final sobre a feature que contém os objetivos que devem ser atingidos, quais foram atingidos, como foram atingidos, as métricas relacionadas com cada um dos objetivos.
 
@@ -230,7 +229,7 @@ Seguindo a proposta citada acima, o relatório esperado deve seguir o template a
    * Conclusão
    * Comparações e afirmações
 
-## 10. Referências 
+## 9. Referências 
 
 BERNARDO, Paulo C; KON, Fabio. A Importância dos Testes Automatizados. Engenharia de Software Magazine, volume 1, p54-57. 2008. Disponível em:  [ime](https://www.ime.usp.br/~kon/papers/EngSoftMagazine-IntroducaoTestes.pdf). Acesso em: 16 de abril de 2017.
 
