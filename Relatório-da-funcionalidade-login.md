@@ -1,8 +1,12 @@
 ## Planejamento de analise da funcionalidade
 
-COLOCAR O LINK PARA o relatorio de teste
-Colocar aqui o checklist geral e os específicos (Explicar diferença entre esses)
+A funcionalidade a ser verificada através da ferramenta será o de "Login no sistema". Neste relatório, é apresentado o checklist utilizado para a verificação da ferramenta. Assim como, o resultado obtido nesta verificação. 
+
 ### Checklist Geral
+
+* [ ] O código gerado pela ferramenta condiz com os passos determinados na interface da mesma.
+* [ ] O código gerado pela ferramenta é de boa qualidade, ou seja, utiliza de boas técnicas de programação.
+* [ ] O código gerado pela ferramenta realmente testa a funcionalidade, ou seja, o retorno do teste feito pela ferramenta e o mesmo do esperado.
 
 ### Checklist Específico
 #### Passos a serem verificados
@@ -53,10 +57,7 @@ TS06: Senha incorreta
 
 Colocar aqui o checklist dos parâmetros do flake
 
-## Execução do checklist
-
-Mostrar quais foram os resultados obtidos (Imagem do flake, checklists marcados..., )
-
 ## Conclusão de analise da funcionalidade
 
-colocar observações
+Para a execução do checklist foi verificado cada item listado acima, seguindo os passos e conferindo se os resultados obtidos eram de acordo com o esperado. Os resultados correspondentes a 
+
