@@ -4,9 +4,9 @@ A funcionalidade a ser verificada através da ferramenta será o de "Manter jogo
 
 ### Checklist Geral
 
-* [ ] O código gerado pela ferramenta condiz com os passos determinados na interface da mesma.
+* [x] O código gerado pela ferramenta condiz com os passos determinados na interface da mesma.
 * [ ] O código gerado pela ferramenta é de boa qualidade, ou seja, utiliza de boas técnicas de programação.
-* [ ] O código gerado pela ferramenta realmente testa a funcionalidade, ou seja, o retorno do teste feito pela ferramenta e o mesmo do esperado.
+* [x] O código gerado pela ferramenta realmente testa a funcionalidade, ou seja, o retorno do teste feito pela ferramenta e o mesmo do esperado.
 
 ### Checklist Específico
 #### Passos a serem verificados
