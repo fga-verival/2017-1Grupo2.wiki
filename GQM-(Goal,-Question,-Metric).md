@@ -8,10 +8,13 @@ O principal objetivo da medição no contexto de [Verificação e Validação] d
 
 # Questões
 
-## 
+## _Abstraction Sheet_
 
-## 
-
+| Foco na Qualidade | Fatores de Variação |
+| ---  | --- |
+| <ul><li><b>Q1: </b>Os testes do Selenium irão ser executados e irão se comportar da mesma forma, independente de <i>hardware, software</i> ou sistema operacional?</li>  <li><b>Q2: </b>Os testes implementados no Selenium cobrem as especificações de fluxos normais e de exceção?</li></ul> | <ul><li>Ferramenta não dar suporte a diferentes sistemas operacionais e navegadores</li> <li>A equipe não saber como utilziar a ferramenta (escrita de código de testes)</li></ul> |
+| **Hipóteses de Baseline** | **Impacto nas hipóteses de Baseline** |
+| <ul><li>Ter um backlog de funcionalidades que serão testadas</li><li>Os requisitos já passaram por validação (Coaches e Stakeholders)</li><li>Não possuir testes de aceitação, previamente realizados na aplicação</li><li>Possuir navegadores diferentes e sistemas operacionais distintos</li></ul> | <ul><li>Implementação incorreta de testes que buscam validar requisitos não validados previamente.</li><li>Retrabalho de executar o mesmo teste sob visões diferentes</li></ul> |
 
 # Métricas
 
