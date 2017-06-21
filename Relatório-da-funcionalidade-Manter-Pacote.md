@@ -46,4 +46,13 @@ Colocar aqui o checklist dos parâmetros do flake
 
 ## Conclusão de analise da funcionalidade
 
-Para a execução do checklist foi verificado cada item listado acima, seguindo os passos e conferindo se os resultados obtidos eram de acordo com o esperado. Os resultados correspondentes a 
+Para a execução do checklist foi verificado cada item listado acima, seguindo o passo a passo determinado e conferindo se os resultados obtidos eram de acordo com o esperado. Desta forma os resultados aferiram foram:
+
+* O código gerado pela ferramenta condiz sim com os passos determinados na interface da mesma. Porém a ferramenta gera, em alguns casos, código duplicado o que causou dúvida nos executores do checklist. Caso semelhante a funcionalidade de Login.
+
+* O retorno do teste gerado pela ferramenta é o mesmo do esperado.
+
+* Em relação ao o código gerado pela ferramenta é de boa qualidade, foi atestado em [Relatório de teste do Manter Pacote](https://github.com/fga-verival/2017-1Grupo2/wiki/Relat%C3%B3rio-de-teste-Manter-Pacote). Que o código não respeita folha de estilo e como citado anteriormente esta gera código duplicado.
+
+Desta forma, assim como na funcionalidade de "Login no sistema", nota se que quase todos os itens do checklist foram atendidos. Permanecendo, o único que não atendeu foi em relação a qualidade do código gerado. O que demonstra que a ferramenta executa os passos determinados corretamente e que os resultados esperados são equivalentes ao esperado. Porém, quando se trata da qualidade do código gerado a ferramenta falha.
+
