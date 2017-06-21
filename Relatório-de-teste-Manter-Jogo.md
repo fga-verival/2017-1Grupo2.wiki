@@ -8,7 +8,7 @@ A funcionalidade de gerenciar jogo tem como pré-condição, estar logado no sis
 
 Para os testes de aceitação foram escolhidos principalmente os fluxos de exceção, ou seja, os campos que são requeridos obrigatoriamente para que o jogo seja criado. Assim sendo, foi testado se realmente não era possível salvar as informações. 
 
-Além do teste de criação foram realizados testes para a alteração e deleção de um jogo. 
+Além do teste de criação foram realizados testes para a alteração e deleção de um jogo. Todos os testes para essa funcionalidade podem ser encontrados [aqui](https://github.com/fga-verival/2017-1Grupo2/commit/889d313529f24290b68db984703b2c2d2317d090)
 
 ### Problemas encontrados
 
