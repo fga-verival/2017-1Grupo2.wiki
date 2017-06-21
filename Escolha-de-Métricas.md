@@ -8,7 +8,16 @@
 
 ## 2.1 Qualidade Interna
 
+De acordo com a (ISO 25021, 2011) a qualidade interna é definida como a 
+> "Medida do grau em que um conjunto de propriedades estáticas de um produto de software satisfaz as necessidades declaradas e implícitas para que o produto de software seja usado em condições especificadas"
+
+<p align="justify">Elas podem ser aplicadas a um produto de software não-executável durante as etapas de desenvolvimento. As medidas internas de qualidade, proporcionam aos usuários a capacidade de medir a qualidade dos produtos intermediarios, e assim, prever a qualidade do produto final (ISO/IEC 25023, 2011).</p>
+
 ## 2.2 Qualidade Externa
+De acordo com a (ISO 25021, 2011) a qualidade externa é definida como a
+> "Medida do grau em que um produto de software permite o comportamento de um sistema para satisfazer as necessidades declaradas e implícitas do sistema, incluindo o software a ser usado em condições especificadas"
+
+<p align="justify">As medidas de qualidade externa podem ser utilizadas para medir a qualidade do produto/sistema/software medindo o comportamento deste. Essas medidas só podem ser utilizadas durante os estágios de teste do processo de ciclo de vida do produto. As medições ocorrem ao executar o produto no ambiente do sistema no qual se deseja operar (ISO/IEC 25023, 2011). </p>
 
 ## 2.3 Testes de Aceitação
 
