@@ -31,12 +31,12 @@ O principal objetivo da medição no contexto de [Verificação e Validação] d
 
 | Métrica | Adaptabilidade ao Ambiente de Software |
 | :---: | :---: |
-| **Objetivo de Medição** |  |
-| **Fórmula** |  |
-| **Escala de Medição** |  |
+| **Objetivo de Medição** | Garantir que os testes realizados pela ferramenta irão se comportar da mesma maneira, independente do navegador web em que são utilizados. |
+| **Fórmula** | **NoI / NoT**. NoI = (Número de funções operacionais cujas tarefas não foram concluídas ou não resultaram suficientes para atender os níveis adequados durante os testes operacionais combinados com hardware ambiental). NoT = (Número total de funções que foram testadas). |
+| **Escala de Medição** | Racional |
 | **Coleta** | <b>Responsável: </b><br></br><b>Periodicidade ou Evento: </b>Semanalmente (ou a cada Sprint realizada pela equipe de Gerência de Projetos e Portfólio<br></br><b>Ferramenta: </b>Selenium;<br></br><b>Armazenamento: </b> Os dados da execução dos testes serão armazenados em uma planilha Excel disponível no Google Drive para os integrantes das Equipes de Verificação e Validação e também para a Equipe de Gerência de Projetos e Portfólio. |
-| **Análise** | <b>Responsável:</b> <br></br> |
-| **Meta** |  |
+| **Análise** | <b>Responsável:</b> <br></br>A equipe de validação julga que um número razoável de testes que falhem estejam em torno de 10% levando em conta as diferenças de bibliotecas utilizadas nos navegadores (interpretador de HTML), e que pode influenciar na aprovação destes testes pela ferramenta.</br> Portanto, se a razão **NoI / NoT** for _maior ou igual_ a 0.1, considera-se que a ferramenta não tem uma boa margem de adaptabilidade à diferentes tipos de software, ou os testes não foram escritos corretamente. Se a razão **NoI / NoT** for _menor_ que 0.1, os testes se adaptam bem em diferentes configurações de hardware.|
+| **Meta** | Estabelecer uma razão de no máximo 0.1 (ou 10%) de testes que não funcionam em diferentes navegadores web. |
 
 ## Adaptabilidade ao Ambiente Organizacional
 
