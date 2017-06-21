@@ -27,8 +27,8 @@
   * **Testes**
     * [Login](https://github.com/fga-verival/2017-1Grupo2/wiki/Relatório-de-teste-Login)
     * [Manter Pacote](https://github.com/fga-verival/2017-1Grupo2/wiki/Relatório-de-teste-Manter-Pacote)
-    * [Manter Pacote](https://github.com/fga-verival/2017-1Grupo2/wiki/Relatório-de-teste-Manter-Perfil-do-Administrador)
+    * [Manter Perfil do Administrador](https://github.com/fga-verival/2017-1Grupo2/wiki/Relatório-de-teste-Manter-Perfil-do-Administrador)
   * **Checklist**
-    * [Manter Pacote](https://github.com/fga-verival/2017-1Grupo2/wiki/Relatório-da-funcionalidade-Manter-Pacote)
     * [Login](https://github.com/fga-verival/2017-1Grupo2/wiki/Relat%C3%B3rio-da-funcionalidade-Login)
+    * [Manter Pacote](https://github.com/fga-verival/2017-1Grupo2/wiki/Relatório-da-funcionalidade-Manter-Pacote)    
 * [Relatório Final](https://github.com/fga-verival/2017-1Grupo2/wiki/Relatório-Final)
