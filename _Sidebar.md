@@ -34,5 +34,6 @@
   * **Relatórios dos Testes**
     * [Manter Perfil do Administrador](https://github.com/fga-verival/2017-1Grupo2/wiki/Relatório-de-teste-Manter-Perfil-do-Administrador)
   * **Relatórios dos Checklist**
+    * [Manter Perfil do Administrador](https://github.com/fga-verival/2017-1Grupo2/wiki/Relatório-da-funcionalidade-Manter-Perfil-do-Administrador)
 
 * [Relatório Final](https://github.com/fga-verival/2017-1Grupo2/wiki/Relatório-Final)
