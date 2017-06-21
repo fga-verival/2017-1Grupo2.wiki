@@ -101,7 +101,7 @@ A Validação de uma ferramenta de automatização de testes de aceitação gera
 
 ## 7. Proposta de solução
 
-<p align="justify"> A fim de conseguir discorrer sobre o problema para chegar a resposta às questões elencadas, uma possível proposta de método sería reunir dados de sistemas que utilizaram ferramentas automatizadas nos testes de aceitação. E a partir desses dados, aplicar alguma técnica para comprovar a efetividade da ferramenta. Entretanto, isso não abrangeria o outro aspecto do problema levantado, que é a utilização de revisões técnicas formais. 
+<p align="justify"> A fim de conseguir discorrer sobre o problema para chegar a resposta às questões elencadas, um possível caminho seria reunir dados de sistemas que utilizaram ferramentas automatizadas nos testes de aceitação. E a partir desses dados, aplicar alguma técnica para comprovar a efetividade da ferramenta. Entretanto, isso não abrangeria o outro aspecto do problema levantado, que é a utilização de revisões técnicas formais. 
 
 <p align="justify"> Assim, a proposta de solução corrente é adentrar em um processo de desenvolvimento incremental de software que utilizará os testes de aceitação periodicamente. Tal fato, contribui para que as RTF sejam aplicadas em um contexto menor, o que proporciona uma análise mais resumida sobre o efeito da ferramenta. 
 
