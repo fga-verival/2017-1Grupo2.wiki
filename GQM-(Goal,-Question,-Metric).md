@@ -63,5 +63,3 @@ O principal objetivo da medição no contexto de [Verificação e Validação] d
 | **Análise** | <b>Responsável: </b>Pedro Ivo <br></br> Verificar os requisitos que foram especificados e quais foram testados. Se a razão for menor que 75% (visto que talvez não seja possível testar todos os fluxos de exceção), então precisa-se rever quais testes não foram implementados implementados, ou se a especificação foi feita incorretamente. Caso contrário, houve implementação correta de fluxos normais e de exceção. |
 | **Meta** | Garantir no máximo 25% de testes não implementados conforme a especificação. |
 
-# Indicadores
-
