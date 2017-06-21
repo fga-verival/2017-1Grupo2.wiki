@@ -65,7 +65,7 @@ Para a execução do checklist foi verificado cada item listado acima, seguindo 
 
 * O retorno do teste gerado pela ferramenta é o mesmo do esperado.
 
-* Em relação ao o código gerado pela ferramenta é de boa qualidade, foi atestado em EXECUÇÃODOTESTE(COLOCAR LINK). Que o código não respeita folha de estilo e como citado anteriormente esta gera código duplicado.
+* Em relação ao o código gerado pela ferramenta é de boa qualidade, foi atestado em [Relatório de teste do login](https://github.com/fga-verival/2017-1Grupo2/wiki/Relat%C3%B3rio-de-teste-Login). Que o código não respeita folha de estilo e como citado anteriormente esta gera código duplicado.
 
 Desta forma, nota se que quase todos os itens do checklist foram atendidos sendo o único que não foi em relação a qualidade do código gerado. O que demonstra que a ferramenta executa os passos determinados corretamente e que os resultados esperados são equivalentes ao esperado. Porém, quando se trata da qualidade do código gerado a ferramenta falha.
 
