@@ -53,8 +53,8 @@ O principal objetivo da medição no contexto de [Verificação e Validação] d
 
 | Métrica | Integridade Funcional das Funções de Teste Incorporadas |
 | :---: | :---: |
-| **Objetivo de Medição** |  |
-| **Fórmula** |  |
+| **Objetivo de Medição** | Garantir que os testes sejam implementados, de modo, a cobrir toda a implementação realizada, testando tanto os fluxos normais, quanto os de exceção. |
+| **Fórmula** | **NFI / NFN**. NFI = (Número de funções de teste implementadas conforme a especificação). NFN = (Número de funções de teste necessárias). |
 | **Escala de Medição** |  |
 | **Coleta** | <b>Responsável: </b><br></br><b>Periodicidade ou Evento: </b>Semanalmente (ou a cada Sprint realizada pela equipe de Gerência de Projetos e Portfólio<br></br><b>Ferramenta: </b>Selenium;<br></br><b>Armazenamento: </b> Os dados da execução dos testes serão armazenados em uma planilha Excel disponível no Google Drive para os integrantes das Equipes de Verificação e Validação e também para a Equipe de Gerência de Projetos e Portfólio. |
 | **Análise** | <b>Responsável:</b> <br></br> |
