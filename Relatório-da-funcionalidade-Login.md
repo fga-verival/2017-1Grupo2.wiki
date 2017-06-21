@@ -3,10 +3,11 @@
 A funcionalidade a ser verificada através da ferramenta será o de "Login no sistema". Neste relatório, é apresentado o checklist utilizado para a verificação da ferramenta. Assim como, o resultado obtido nesta verificação. 
 
 ### Checklist Geral
+Representa informações gerais que a equipe de Verificação e Validação de Software deseja aferir sobre a ferramenta. Sendo esses:
 
-* [ ] O código gerado pela ferramenta condiz com os passos determinados na interface da mesma.
-* [ ] O código gerado pela ferramenta é de boa qualidade, ou seja, utiliza de boas técnicas de programação.
-* [ ] O código gerado pela ferramenta realmente testa a funcionalidade, ou seja, o retorno do teste feito pela ferramenta e o mesmo do esperado.
+* [x] O código gerado pela ferramenta condiz com os passos determinados na interface da mesma.
+* [x] O código gerado pela ferramenta é de boa qualidade, ou seja, utiliza de boas técnicas de programação.
+* [x] O código gerado pela ferramenta realmente testa a funcionalidade, ou seja, o retorno do teste feito pela ferramenta e o mesmo do esperado.
 
 ### Checklist Específico
 #### Passos a serem verificados
@@ -57,10 +58,15 @@ TS06: Senha incorreta
 
 Colocar aqui o checklist dos parâmetros do flake
 
-## Conclusão de analise da funcionalidade
+## Conclusão de análise da funcionalidade
 
-Para a execução do checklist foi verificado cada item listado acima, seguindo os passos e conferindo se os resultados obtidos eram de acordo com o esperado. Os resultados correspondentes a:
-* [x] O código gerado pela ferramenta condiz com os passos determinados na interface da mesma.
-* [x] O código gerado pela ferramenta realmente testa a funcionalidade, ou seja, o retorno do teste feito pela ferramenta e o mesmo do esperado.
-Foram executados e todos os resultados fornecidos pela ferramenta apresentaram o resultado esperado.
+Para a execução do checklist foi verificado cada item listado acima, seguindo o passo a passo determinado e conferindo se os resultados obtidos eram de acordo com o esperado. Desta forma os resultados aferiram foram:
+* O código gerado pela ferramenta condiz sim com os passos determinados na interface da mesma. Porém a ferramenta gera, em alguns casos, código duplicado o que causou dúvida nos executores do checklist.
+
+* O retorno do teste gerado pela ferramenta é o mesmo do esperado.
+
+* Em relação ao o código gerado pela ferramenta é de boa qualidade, foi atestado em EXECUÇÃODOTESTE(COLOCAR LINK). Que o código não respeita folha de estilo e como citado anteriormente esta gera código duplicado.
+
+Desta forma, nota se que quase todos os itens do checklist foram atendidos sendo o único que não foi em relação a qualidade do código gerado. O que demonstra que a ferramenta executa os passos determinados corretamente e que os resultados esperados são equivalentes ao esperado. Porém, quando se trata da qualidade do código gerado a ferramenta falha.
+
 
