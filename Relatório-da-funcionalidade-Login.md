@@ -6,7 +6,7 @@ A funcionalidade a ser verificada através da ferramenta será o de "Login no si
 Representa informações gerais que a equipe de Verificação e Validação de Software deseja aferir sobre a ferramenta. Sendo esses:
 
 * [x] O código gerado pela ferramenta condiz com os passos determinados na interface da mesma.
-* [x] O código gerado pela ferramenta é de boa qualidade, ou seja, utiliza de boas técnicas de programação.
+* [ ] O código gerado pela ferramenta é de boa qualidade, ou seja, utiliza de boas técnicas de programação.
 * [x] O código gerado pela ferramenta realmente testa a funcionalidade, ou seja, o retorno do teste feito pela ferramenta e o mesmo do esperado.
 
 ### Checklist Específico
