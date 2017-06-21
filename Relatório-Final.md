@@ -28,9 +28,11 @@
 
 ## 3. Respostas de pesquisa
 
-1.
+Com base na pesquisa-ação realizada conseguimos aferir respostas as perguntas levantadas em nossa metodologia de pesquisa escolhida. Sendo, respectivamente, as respostas para as questões apresentadas no tópico anterior:
 
-2.
+1. Com base nos parâmetros que estabelecemos para responder esta questão, a resposta é: Sim, é possível que a funcionalidade seja validada. 
+
+2. 
 
 3.
 
