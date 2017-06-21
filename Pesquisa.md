@@ -2,11 +2,11 @@
 
 [1. Introdução](#1-tema)  
 [2. Metodologia](#2-metodologia)   
-[3. Questões de pesquisa](#3-quest%C3%B5es-de-pesquisa)  
-[4. Referencial teórico](#4-referencial-te%C3%B3rico)  
-[5. Proposta de solução](#5-proposta-de-solu%C3%A7%C3%A3o)   
-[6. Artefatos](#6-artefatos)   
-[7. Geração dos artefatos](#7-gera%C3%A7%C3%A3o-dos-artefatos)     
+[3. Questões de pesquisa](#3-quest%C3%B5es-de-pesquisa)   
+[4. Proposta de solução](#5-proposta-de-solu%C3%A7%C3%A3o)   
+[5. Artefatos](#6-artefatos)   
+[6. Geração dos artefatos](#7-gera%C3%A7%C3%A3o-dos-artefatos)   
+[7. Referencial teórico](#7-referencial-te%C3%B3rico)   
 [8. Referências](#8-referências)    
 
 --------
@@ -18,7 +18,12 @@
 **Pesquisa-ação da validação da confiabilidade dos resultados de uma ferramenta de automatização de testes de aceitação através de revisões técnicas formais.**
 <p align="justify"> A partir do uso de ferramentas que geram testes de aceitação de forma automatizada, na disciplina de GPP, o nosso grupo vem com a proposta de validar a confiabilidade desses testes. 
 
-### 1.2 Problema
+### 1.2. Contexto
+	
+<p align="justify">O projeto em questão trata-se de um trabalho desenvolvido na disciplina de GPP/MDS em que há um desenvolvimento de uma plataforma de jogos. Atualmente a Universidade de Brasília (UnB) oferece aos seus alunos diversas disciplinas em diferentes áreas que são integradas umas com as outras com o fim de desenvolver um jogo digital completo. Nessas disciplinas, alunos de design que cursam a disciplina de Design de Jogos, são encarregados por desenvolver a parte artística visual do jogo, como o desenho de telas e personagens. Os alunos de programação que cursam a disciplina Tópicos especiais em jogos digitais, desenvolvem toda a lógica para o funcionamento dos jogos. Os alunos da disciplina Música para jogos, são responsáveis por todos os efeitos sonoros dos jogos. Desta forma, sentiu-se a necessidade de se criar um portfólio para os jogos criados pelos alunos dessas disciplinas, dando origem a plataforma de jogos. Essa plataforma está sendo desenvolvimeda nas disciplinas de GPP e MDS, e entre os vários pré-requisitos que o projeto deve atender ao longo do desenvolvimento um deles é a realização dos testes de aceitação, nos quais além de terem que atigir uma determinada cobertura os testes devem realmente testar a aplicação.
+
+
+### 1.3 Problema
 
 <p align="justify"> A problemática levantada é saber sobre a confiabilidade dos resultados de determinada ferramenta de automatização de testes de aceitação, bem como, a possibilidade da utilização de revisões técnicas formais para aumentar a irrefutabilidade da ferramenta.
 
@@ -74,11 +79,6 @@ Verificar se o mecanismos (checklist) escolhidos se adequaram para a validação
 
 <p align="justify">Os papéis de pesquisador e testador serão executados pelos membros da equipe de alunos da disciplina de Verificação e Validação de Software. A equipe de testadores será constituída também dos membros da disciplina de Metodologias de Desenvolvimento de Software. Enquanto, o papel de orientador será executado pelo professor e monitor da disciplina.
 
-### 2.4. Contexto
-	
-<p align="justify">O projeto em questão trata-se de um trabalho desenvolvido na disciplina de GPP/MDS em que há um desenvolvimento de uma plataforma de jogos. Atualmente a Universidade de Brasília (UnB) oferece aos seus alunos diversas disciplinas em diferentes áreas que são integradas umas com as outras com o fim de desenvolver um jogo digital completo. Nessas disciplinas, alunos de design que cursam a disciplina de Design de Jogos, são encarregados por desenvolver a parte artística visual do jogo, como o desenho de telas e personagens. Os alunos de programação que cursam a disciplina Tópicos especiais em jogos digitais, desenvolvem toda a lógica para o funcionamento dos jogos. Os alunos da disciplina Música para jogos, são responsáveis por todos os efeitos sonoros dos jogos. Desta forma, sentiu-se a necessidade de se criar um portfólio para os jogos criados pelos alunos dessas disciplinas, dando origem a plataforma de jogos.
-
-
 ## 3. Questões de pesquisa
 
 1. **É possível garantir que uma funcionalidade está validada com o resultado de uma ferramenta de teste de aceitação automatizado?**
@@ -89,20 +89,7 @@ Verificar se o mecanismos (checklist) escolhidos se adequaram para a validação
 
 A Validação de uma ferramenta de automatização de testes de aceitação gera resultados "significativos" para o que se é esperado utilizando mecanismos de revisões de técnicas formais.
 
-
-## 4. Referencial teórico
-
-<p align="justify"> A forma convencional em que são desenvolvidos os softwares, em sua grande maioria, resume-se em estudar o problema, pensar em sua solução e posteriormente implementá-la (BERNARDO; KON, 2008). Com o passar dos anos e surgimento de novas metodologias de desenvolvimento notou-se um avanço na forma de desenvolver os softwares (na metodologia ágil com o uso cada vez mais frequente de vários tipos de testes), bem como garantir a qualidade deste sistema - com a presença do cliente, programadores, gerentes e equipe de homologação (BERNARDO; KON, 2008).
-
-<p align="justify"> O teste de aceitação, segundo (FILHO; DA SILVA, 2010), envolvem a escrita de testes a partir das indagações realizadas aos interessados no negócio. Tais testes são escritos em uma linguagem comum (Português, Inglês, Espanhol, etc) que seja dominada pela equipe, podendo ser facilmente interpretados sem a necessidade de conhecimentos avançados, especificamente sobre como testar (FILHO; DA SILVA, 2010).
-
-<p align="justify"> Pode-se então afirmar que testes de aceitação são uma confirmação de que os requisitos foram aceitos de acordo com as expectativas e necessidades do cliente (MEYERS, 1979). Atualmente é possível encontrar uma abordagem sistemática dos testes de aceitação (HSIA, 1997). E as definições e especificações de testes são encontradas na ISO/IEC/IEEE 29119.
-
-<p align="justify"> Uma alternativa para a realização de testes de aceitação é realizá-los de forma automatizada. Isso porque testes automatizados aumentam a qualidade e permitem melhor uso dos recursos principalmente quando os testes são para um produto padronizado, quando não tem muitas características únicas (TAIPALE, 2011). Taipale destaca que os testes automatizados aumentam a qualidade, velocidade e reuso. Apesar de também ter seus pontos negativos como novos custos, o tipo do produto pode influenciar na aplicabilidade do teste, a automação não elimina todos os custos com pessoal e é preciso implementar uma cultura de testes automatizados nos funcionários.
-
-<p align="justify"> Além disso, uma área da Engenharia de Software, também conhecida como Verificação e Validação, preocupa-se em revisar processos e artefatos inerentes ao desenvolvimento de software (PRESSMAN, 2010). Uma das técnicas, conhecida como Revisão Técnica Formal (RTF) é uma atividade de garantia de qualidade de software realizada por engenheiros de software e outros profissionais. Seu objetivo limita-se a perceber erros de implementação de software, verificar se o software satisfaz seus requisitos, garantir a padronização, desenvolvimento uniforme e tornar projetos mais administráveis (PRESSMAN, 2010).
-
-## 5. Proposta de solução
+## 4. Proposta de solução
 
 <p align="justify"> A fim de conseguir discorrer sobre o problema para chegar a resposta às questões elencadas, um possível caminho seria reunir dados de sistemas que utilizaram ferramentas automatizadas nos testes de aceitação. E a partir desses dados, aplicar alguma técnica para comprovar a efetividade da ferramenta. Entretanto, isso não abrangeria o outro aspecto do problema levantado, que é a utilização de revisões técnicas formais. 
 
@@ -123,12 +110,12 @@ A Validação de uma ferramenta de automatização de testes de aceitação gera
 5. Por fim, será elaborado um relatório com a execução e a conclusão a respeito dos questionamentos levantados.
 
 
-## 6. Artefatos
+## 5. Artefatos
 
 Foi dividido os artefatos que serão gerados em duas realidades diferentes. A primeira, abrange ferramentas, onde para fazer toda a verificação e validação de testes de aceitação de um software, será utilizado uma ferramenta que possa de certa forma “navegar" entre o sistema, garantindo ou não objetivos baseados em regras e/ou requisitos associados à uma ação do usuário. A segunda, abrange a fase das revisões técnicas formais, onde se irá avaliar, inspecionar e obter uma afirmação se os resultados da ferramenta é correto ou não.
 
 
-### 6.1. Artefatos da Ferramenta
+### 5.1. Artefatos da Ferramenta
 
 <p align="justify"> As ferramentas partem do princípio que deverão existir reações satisfatórias para determinadas ações no comportamento do software, como por exemplo, o sucesso em um redirecionamento a partir de um botão clicado, a validação de um formulário, se o pagamento de um produto foi confirmado, se o produto foi adicionado ao carrinho corretamente, etc. Com isso, existe etapas para que um usuário percorra para atingir aquele objetivo. As ferramentas foram construídas em volta desse cenário, onde o artefato gerado envolve:
 
@@ -146,11 +133,11 @@ Foi dividido os artefatos que serão gerados em duas realidades diferentes. A pr
 * Tempo de resposta do sistema.
 * Organização separado por cenário de forma facilmente lida.
 
-### 6.2. Artefatos da Revisão Técnica Formal
+### 5.2. Artefatos da Revisão Técnica Formal
 
 <p align="justify"> A revisão técnica, neste caso, tem um objetivo claro de analisar o artefato gerado pela ferramenta. Acredita-se que podem existir uma grande quantidade de casos e possíveis caminhos em cada cenário analisado. Sendo assim, foi definido dois artefatos para a execução da revisão. A primeira, é uma checklist categorizada, e a segunda, um relatório.
 
-#### 6.2.1. Checklist Categorizada
+#### 5.2.1. Checklist Categorizada
 
 <p align="justify"> A checklist categorizada listará de forma completa os objetivos, possíveis acertos, possíveis erros e casos de fluxos de exceções que podem não ser agregados por uma ferramenta. Ela será categorizada de uma forma que abrange cada feature ou cenário a ser analisado de forma individual, pois cada um tem seu fluxo diferente. Ou seja, será formado uma grande checklist, que será um conjunto de checklists objetivas e claras para que podemos sentir confortável em concluir a nossa análise.
 
@@ -159,17 +146,17 @@ Foi dividido os artefatos que serão gerados em duas realidades diferentes. A pr
 <p align="justify"> Caso haja necessidade de abranger pontos que podem ser comuns em diversos cenários ou features, terá uma parte da checklist com sua titulação devida que terá esses itens descritos. Esses itens, mesmo que universais, serão analisadas diversas vezes de acordo com cada item, pois os resultados podem ser diferentes, mesmo que inputs e outputs sejam parecidos ou até iguais.
 
 
-#### 6.2.2. Relatório
+#### 5.2.2. Relatório
 
 <p align="justify"> Com a escolha bem definida da ferramenta, e com uma checklist bem definida acerca de todos os fluxos e pontos abordados por cada cenário, a revisão será efetuada separadamente. Para finalizar, todos os resultados gerados serão abordados em um relatório geral. Esse artefato é importante para mostrar as métricas colhidas, e se os objetivos da checklist foram alcançados, além de comparações e afirmações.
 
 <p align="justify"> Como a checklist foi categorizada, o relatório mostrará os resultados separados por cenário. E então, ao final da análise de todo seu contexto, terá os resultados e um relatório de forma completa e geral, colocando na balança todas as comparações efetuadas de acordo com a ferramenta, e a revisão da checklist. No final do relatório, será dado uma conclusão final acerca de todo o projeto e se os testes cobertos pela ferramenta realmente cobriram os objetivos cuidadosamente elaborados pela checklist.
 
-## 7. Geração dos artefatos
+## 6. Geração dos artefatos
 
 <p align="justify"> Como resultado de todo o trabalho elucidado acima, a pesquisa tem como proposta entregar os artefatos listados anteriormente, checklist e relatório. Cada artefato será confeccionado seguindo o seu respectivo processo.
 
-### 7.1. Processo do Checklist
+### 6.1. Processo do Checklist
 
 <p align="justify"> O checklist é criado individualmente para cada cenário, considerando que uma feature possui vários cenários (fluxo principal, fluxos alternativos e fluxos de exceção). Cada cenário é escrito com o objetivo de descrever um passo a passo de uma das etapas da funcionalidade em questão, assim a checklist de um cenário deve ser elaborada de forma que seja correspondente à esses objetivos. 
 
@@ -201,7 +188,7 @@ Exemplo:
 
 <p align="justify"> Como podemos ver o exemplo acima é um checklist voltado completamente para o usuário em relação a feature, ou seja, se o passo a passo de cada cenário atende as expectativas do usuário de forma tal que ele consiga alcançar o seu objetivo final (no exemplo acima o objetivo é realizar o login).
 
-### 7.2. Processo do Relatório
+### 6.2. Processo do Relatório
 
 <p align="justify"> O relatório é o artefato final sobre a feature que contém os objetivos que devem ser atingidos, quais foram atingidos, como foram atingidos, as métricas relacionadas com cada um dos objetivos.
 
@@ -232,6 +219,20 @@ Seguindo a proposta citada acima, o relatório esperado deve seguir o template a
 
    * Conclusão
    * Comparações e afirmações
+
+
+
+## 7. Referencial teórico
+
+<p align="justify"> A forma convencional em que são desenvolvidos os softwares, em sua grande maioria, resume-se em estudar o problema, pensar em sua solução e posteriormente implementá-la (BERNARDO; KON, 2008). Com o passar dos anos e surgimento de novas metodologias de desenvolvimento notou-se um avanço na forma de desenvolver os softwares (na metodologia ágil com o uso cada vez mais frequente de vários tipos de testes), bem como garantir a qualidade deste sistema - com a presença do cliente, programadores, gerentes e equipe de homologação (BERNARDO; KON, 2008).
+
+<p align="justify"> O teste de aceitação, segundo (FILHO; DA SILVA, 2010), envolvem a escrita de testes a partir das indagações realizadas aos interessados no negócio. Tais testes são escritos em uma linguagem comum (Português, Inglês, Espanhol, etc) que seja dominada pela equipe, podendo ser facilmente interpretados sem a necessidade de conhecimentos avançados, especificamente sobre como testar (FILHO; DA SILVA, 2010).
+
+<p align="justify"> Pode-se então afirmar que testes de aceitação são uma confirmação de que os requisitos foram aceitos de acordo com as expectativas e necessidades do cliente (MEYERS, 1979). Atualmente é possível encontrar uma abordagem sistemática dos testes de aceitação (HSIA, 1997). E as definições e especificações de testes são encontradas na ISO/IEC/IEEE 29119.
+
+<p align="justify"> Uma alternativa para a realização de testes de aceitação é realizá-los de forma automatizada. Isso porque testes automatizados aumentam a qualidade e permitem melhor uso dos recursos principalmente quando os testes são para um produto padronizado, quando não tem muitas características únicas (TAIPALE, 2011). Taipale destaca que os testes automatizados aumentam a qualidade, velocidade e reuso. Apesar de também ter seus pontos negativos como novos custos, o tipo do produto pode influenciar na aplicabilidade do teste, a automação não elimina todos os custos com pessoal e é preciso implementar uma cultura de testes automatizados nos funcionários.
+
+<p align="justify"> Além disso, uma área da Engenharia de Software, também conhecida como Verificação e Validação, preocupa-se em revisar processos e artefatos inerentes ao desenvolvimento de software (PRESSMAN, 2010). Uma das técnicas, conhecida como Revisão Técnica Formal (RTF) é uma atividade de garantia de qualidade de software realizada por engenheiros de software e outros profissionais. Seu objetivo limita-se a perceber erros de implementação de software, verificar se o software satisfaz seus requisitos, garantir a padronização, desenvolvimento uniforme e tornar projetos mais administráveis (PRESSMAN, 2010).
 
 ## 8. Referências 
 
