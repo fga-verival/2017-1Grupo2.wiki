@@ -18,7 +18,7 @@
 ### 1.1 Tema
 
 **Pesquisa-ação da validação da confiabilidade dos resultados de uma ferramenta de automatização de testes de aceitação através de revisões técnicas formais.**
-<p align="justify"> A partir do uso de ferramentas que geram testes automatizados, na disciplina de GPP, o nosso grupo vem com a proposta de validar a confiabilidade desses testes. 
+<p align="justify"> A partir do uso de ferramentas que geram testes de aceitação de forma automatizada, na disciplina de GPP, o nosso grupo vem com a proposta de validar a confiabilidade desses testes. 
 
 ### 1.2 Problema
 
