@@ -22,13 +22,17 @@
 * [GQM](https://github.com/fga-verival/2017-1Grupo2/wiki/GQM-(Goal,-Question,-Metric))
 
 ## Execução
-
 * [Execução](https://github.com/fga-verival/2017-1Grupo2/wiki/Execução)
-  * **Testes**
+### Iteração 01
+  * **Relatórios dos Testes**
     * [Login](https://github.com/fga-verival/2017-1Grupo2/wiki/Relatório-de-teste-Login)
     * [Manter Pacote](https://github.com/fga-verival/2017-1Grupo2/wiki/Relatório-de-teste-Manter-Pacote)
-    * [Manter Perfil do Administrador](https://github.com/fga-verival/2017-1Grupo2/wiki/Relatório-de-teste-Manter-Perfil-do-Administrador)
-  * **Checklist**
+  * **Relatórios dos Checklist**
     * [Login](https://github.com/fga-verival/2017-1Grupo2/wiki/Relat%C3%B3rio-da-funcionalidade-Login)
     * [Manter Pacote](https://github.com/fga-verival/2017-1Grupo2/wiki/Relatório-da-funcionalidade-Manter-Pacote)    
+### Iteração 02
+  * **Relatórios dos Testes**
+    * [Manter Perfil do Administrador](https://github.com/fga-verival/2017-1Grupo2/wiki/Relatório-de-teste-Manter-Perfil-do-Administrador)
+  * **Relatórios dos Checklist**
+
 * [Relatório Final](https://github.com/fga-verival/2017-1Grupo2/wiki/Relatório-Final)
