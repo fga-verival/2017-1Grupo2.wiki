@@ -84,7 +84,7 @@ B = (Número de funções de teste necessárias).
 
 [1]. WIEGERS, K. E. Software Requirements. Second Edition. Washington: Microsoft Press, 2009.
 
-[2]. SOMMERVILLE, I. Software Engineering. 9th Edition. Boston: Pearson Education, 2011.
+[2]. ISO/IEC 25021, I. System and software engineering: System and software product Quality Requirements and Evaluation (SQuaRE) – Quality measure elements. International Standards: 2011.
 
 [3]. NAIK, K.; PRIYADARSHI, T. Software Testing and Quality Assurance: Theory and Practice. 2nd Edition. New Jersey: Wiley, 2008.
 
@@ -93,5 +93,3 @@ B = (Número de funções de teste necessárias).
 [5]. ISO/IEC 14764. Information Technology: Software Maintenace. First Edition. International Standards: 1999.
 
 [6]. ISO/IEC 25023. Systems and software engineering: Systems and software Quality Requirements and Evaluation (SQuaRE), Measurement of system and software product quality. International Standards: 2011.
-
-[].
