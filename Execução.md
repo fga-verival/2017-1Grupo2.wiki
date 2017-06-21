@@ -29,6 +29,7 @@ Os testes de aceitação foram feitos de acordo com a descrição e definição 
 * [ ] O sistema de software é capaz de se adaptar ao ambiente de hardware?
 * [ ] O sistema de software é capaz de se adaptar ao ambiente de software?
 * [ ] O sistema de software é capaz de se adaptar ao ambiente operacional?
+* [ ] As funções de teste implementadas são completas?
 
 ## 4. Planejamentos Futuros
 
