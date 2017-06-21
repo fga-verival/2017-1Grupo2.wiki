@@ -21,8 +21,14 @@
 * [[Escolha da Ferramenta]]
 * [GQM](https://github.com/fga-verival/2017-1Grupo2/wiki/GQM-(Goal,-Question,-Metric))
 
+
 ## Execução
 * [Execução](https://github.com/fga-verival/2017-1Grupo2/wiki/Execução)
+
+### Relatório final
+
+* [Relatório Final](https://github.com/fga-verival/2017-1Grupo2/wiki/Relatório-Final)
+
 ### Iteração 01
   * **Relatórios dos Testes**
     * [Login](https://github.com/fga-verival/2017-1Grupo2/wiki/Relatório-de-teste-Login)
@@ -37,5 +43,3 @@
   * **Relatórios dos Checklist**
     * [Manter Perfil do Administrador](https://github.com/fga-verival/2017-1Grupo2/wiki/Relatório-da-funcionalidade-Manter-Perfil-do-Administrador)
     * [Manter Jogo](https://github.com/fga-verival/2017-1Grupo2/wiki/Relatório-da-funcionalidade-Manter-Jogo)
-
-* [Relatório Final](https://github.com/fga-verival/2017-1Grupo2/wiki/Relatório-Final)
