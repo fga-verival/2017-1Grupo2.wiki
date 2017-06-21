@@ -26,6 +26,7 @@ Os testes de aceitação foram feitos de acordo com a descrição e definição 
 * [ ] O código gerado pela ferramenta condiz com os passos determinados na interface da mesma.
 * [ ] O código gerado pela ferramenta realmente testa a funcionalidade, ou seja, o retorno do teste feito pela ferramenta e o mesmo do esperado.
 * [ ] O código gerado pela ferramenta e de boa leitura, ou seja, o programador consegue entender o que foi gerado.
+* [ ] O sistema de software é capaz de se adaptar ao ambiente de hardware?
 
 ## 4. Planejamentos Futuros
 
