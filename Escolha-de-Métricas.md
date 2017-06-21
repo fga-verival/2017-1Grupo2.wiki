@@ -23,7 +23,7 @@ De acordo com a (ISO 25021, 2011) a qualidade externa é definida como a
 
 <p align="jusitfy">Os Testes de Aceitação segundo (NAIK & PRIYADARSHI, 2008) são testes formais, realizados para determinar se um sistema satisfaz seus critérios de aceitação para que o sistema seja aceito pelo cliente. Tais testes ajudam o cliente a determinar se deve ou não modificar requisitos, implementações ou alterações nas interfaces. </p>
 
-<p align="justify">Existem dois tipos de testes de aceitação: Testes de Aceitação do Usuário (TAU) e Testes de Aceitação do Negócio (TAN). Os **TAU** são conduzidos pelo cliente para garantir que o sistema satisfaça os critérios de aceitação contratuais antes de ser entregue, conforme as necessidades do usuário (NAIK & PRIYADARSHI, 2008). Os **TAN** são realizados dentro da Organização de desenvolvimento do fornecedor, para garantir que o sistema passará por todos TAU. A Organização de Desenvolvimento do fornecedor deriva e executa os casos de teste do contrato do cliente, que incluem os critérios de aceitação (NAIK & PRIYADARSHI, 2008). </p>
+<p align="justify">Existem dois tipos de testes de aceitação: Testes de Aceitação do Usuário (TAU) e Testes de Aceitação do Negócio (TAN). Os <b>TAU</b> são conduzidos pelo cliente para garantir que o sistema satisfaça os critérios de aceitação contratuais antes de ser entregue, conforme as necessidades do usuário (NAIK & PRIYADARSHI, 2008). Os <b>TAN</b> são realizados dentro da Organização de desenvolvimento do fornecedor, para garantir que o sistema passará por todos TAU. A Organização de Desenvolvimento do fornecedor deriva e executa os casos de teste do contrato do cliente, que incluem os critérios de aceitação (NAIK & PRIYADARSHI, 2008). </p>
 
 # 3. Métricas
 
