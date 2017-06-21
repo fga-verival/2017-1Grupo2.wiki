@@ -37,7 +37,7 @@
 <p align="justify">Essa metodologia permite, não só a observação de um grupo específico em um contexto de pesquisa, mas permite conceber uma pesquisa com uma finalidade prática. Ou seja, pretende-se fazer a pesquisa e executar uma determinada ação, sendo seu resultado tão importante quanto a pesquisa em si. O grupo de Verificação e Validação (Ver&Val) tem o objetivo específico de pesquisa. Já o grupo de Gestão de Portfólios e Projetos (GPP), que também tem integrantes de Ver&Val, atua como orientador do grupo de Métodos de Desenvolvimento de Software (MDS) com o objetivo do desenvolvimento efetivo das técnicas propostas. Dessa forma, a pesquisa ação é uma escolha adequada para se usar.
 <p align="justify">Alguns tópicos relativos a pesquisa ação que justificaram sua escolha (Thiollent, 1986):
 
-* **Há uma ampla e explícita entre pesquisadores e pesquisados:** Isso se dá pelo envolvimento dos membros da equipe de Ver&Val serem orientadores  de MDS na disciplina GPP;
+* **Há uma ampla e explícita integração entre pesquisadores e pesquisados:** Isso se dá pelo envolvimento dos membros da equipe de Ver&Val serem orientadores  de MDS na disciplina GPP;
 * **Objetivo de pesquisa:** Proposto pela equipe de Ver&Val;
 * **Objetivo específico de resolução do problema:** O resultado dos testes de aceitação que a equipe de MDS e GPP vai gerar é importante no domínio do problema;
 * **Há durante a pesquisa um acompanhamento dos atores:** O grupo de pesquisa tem uma influência direta nas ações tomadas pelos pesquisados.
