@@ -1,7 +1,3 @@
-<!-- use :white_check_mark: done
-    :arrows_clockwise: review
-    :ballot_box_with_check: todo
-    -->
 # Cruzadas
 
 ## V&V para Adquirentes de Software
@@ -12,7 +8,7 @@
 
 ## Teste de Software
 
-* [Relatório](https://github.com/fga-verival/2017-1Grupo2/wiki/relatorio-cruzada)
+* [Relatório Plano de Teste](https://github.com/fga-verival/2017-1Grupo2/wiki/relatorio-cruzada)
 
 # Pesquisa Final
 
@@ -28,10 +24,11 @@
 ## Execução
 
 * [Execução](https://github.com/fga-verival/2017-1Grupo2/wiki/Execução)
+  * **Testes**
+    * [Login](https://github.com/fga-verival/2017-1Grupo2/wiki/Relatório-de-teste-Login)
+    * [Manter Pacote](https://github.com/fga-verival/2017-1Grupo2/wiki/Relatório-de-teste-Manter-Pacote)
+    * [Manter Pacote](https://github.com/fga-verival/2017-1Grupo2/wiki/Relatório-de-teste-Manter-Perfil-do-Administrador)
+  * **Checklist**
     * [Manter Pacote](https://github.com/fga-verival/2017-1Grupo2/wiki/Relatório-da-funcionalidade-Manter-Pacote)
-    * [Login do sistema](https://github.com/fga-verival/2017-1Grupo2/wiki/Relat%C3%B3rio-da-funcionalidade-Login)
-
-
-## Artefatos
-
-<!-- * [Artefatos Complementares](https://github.com/fga-verival/2017-1Grupo2/wiki/artefatos_complementares)-->
+    * [Login](https://github.com/fga-verival/2017-1Grupo2/wiki/Relat%C3%B3rio-da-funcionalidade-Login)
+* [Relatório Final](https://github.com/fga-verival/2017-1Grupo2/wiki/Relatório-Final)
