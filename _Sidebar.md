@@ -28,7 +28,9 @@
 ## Execução
 
 * [Execução](https://github.com/fga-verival/2017-1Grupo2/wiki/Execução)
-* [Checklist Manter Pacote](https://github.com/fga-verival/2017-1Grupo2/wiki/Relatório-da-funcionalidade-Manter-Pacote)
+    * [Manter Pacote](https://github.com/fga-verival/2017-1Grupo2/wiki/Relatório-da-funcionalidade-Manter-Pacote)
+    * [Login do sistema](https://github.com/fga-verival/2017-1Grupo2/wiki/Relat%C3%B3rio-da-funcionalidade-Login)
+
 
 ## Artefatos
 
