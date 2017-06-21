@@ -1,6 +1,6 @@
 ## Planejamento de analise da funcionalidade
 
-A funcionalidade a ser verificada através da ferramenta será o de "Manter Pacote". Neste relatório, é apresentado o checklist utilizado para a verificação da ferramenta. Assim como, o resultado obtido nesta verificação. 
+A funcionalidade a ser verificada através da ferramenta será o de "Manter Pacote". Neste relatório, é apresentado o checklist utilizado para a verificação da ferramenta. Assim como o resultado obtido nesta verificação. 
 
 ### Checklist Geral
 
@@ -42,7 +42,31 @@ TC05 - Adicionar outro(a) Package
 
 #### Parâmetros de qualidade de código
 
-Colocar aqui o checklist dos parâmetros do flake
+**Código de acordo com a folha de estilo (pep8):**
+
+* [ ] A identação segue ao padrão de estilo? Ex: Não mistura tabulações e espaços? existe identação nos lugares esperados? Existe identação onde não deveria ter?
+
+* [ ] Os espaços em branco seguem ao padrão de estilo? Ex: Existem espaços antes ou depois de “(” , “)”   e “:”  ? Existem múltiplos espaços antes ou depois de um operador? Existem múltiplas tabulações antes ou depois de um operador?
+
+* [ ] As linhas em branco seguem ao padrão de estilo? Ex: Era esperado uma linha em branco mas não tem. Existem linhas em branco depois de um decorador de função? Existem as duas linhas em branco depois do fim de uma declaração de classe?
+
+* [ ] Os imports seguem ao padrão de estilo? Ex: Existem múltiplos imports em uma linha? Os imports estão no início do arquivo?
+
+* [ ] O tamanho da linha segue ao padrão de estilo? Ex: As linhas não são muito longas (menos de 79 caracteres)?
+
+* [ ] As declarações seguem ao padrão de estilo? Ex: Existem múltiplas declarações em uma linha? As declarações terminam com “ ;” ? Não existem comparação de tipos, usa-se o “ isinstance()” ? Comparações buleanas seguem o padrão?
+
+* [ ] Existe erros de runtime? Ex: SyntaxError, IndentationError ou IOError?
+
+
+**Código sem erros de lógica e sintaxe (pyflakes):**
+* [ ] Existem erros relativos a imports? Um modulo é importado e nunca usado?
+
+* [ ] Existe repetição de dados? Chaves de um dicionário ou valores? Muitas expressões na atribuição de valores de uma só vez?
+
+* [ ] Existem expressões usadas de forma errada? Ex: Existem algum break ou continue fora de um loop? Existem um continue dentro de um bloco finaly? Existe um return fora de uma função?
+
+* [ ] Existem erros na atribuição de variáveis? Ex: Existem variáveis referenciadas antes da definição? Existem variáveis declaradas e nunca usadas? Há duplicação no argumento de funções?
 
 ## Conclusão de analise da funcionalidade
 
@@ -55,4 +79,3 @@ Para a execução do checklist foi verificado cada item listado acima, seguindo 
 * Em relação ao o código gerado pela ferramenta é de boa qualidade, foi atestado em [Relatório de teste do Manter Pacote](https://github.com/fga-verival/2017-1Grupo2/wiki/Relat%C3%B3rio-de-teste-Manter-Pacote). Que o código não respeita folha de estilo e como citado anteriormente esta gera código duplicado.
 
 Desta forma, assim como na funcionalidade de "Login no sistema", nota se que quase todos os itens do checklist foram atendidos. Permanecendo, o único que não atendeu foi em relação a qualidade do código gerado. O que demonstra que a ferramenta executa os passos determinados corretamente e que os resultados esperados são equivalentes ao esperado. Porém, quando se trata da qualidade do código gerado a ferramenta falha.
-
