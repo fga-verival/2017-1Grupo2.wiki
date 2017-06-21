@@ -12,33 +12,33 @@ A funcionalidade a ser verificada através da ferramenta será o de "Manter Paco
 #### Passos a serem verificados
  
 TC01 - Campo 'Package' vazio
-* [ ] Acessar a página de cadastrar game
-* [ ] No campo 'Package' não inserir nenhum dado
-* [ ] Solicitar alguma ação
-* [ ] Aparecer uma mensagem de erro informando informando que nenhum foi pacote foi adicionado no campo 'Package' e a ação não será realizada
+* [x] Acessar a página de cadastrar game
+* [x] No campo 'Package' não inserir nenhum dado
+* [x] Solicitar alguma ação
+* [x] Aparecer uma mensagem de erro informando informando que nenhum foi pacote foi adicionado no campo 'Package' e a ação não será realizada
  
 TC02 - Campo 'Platforms' vazio
-* [ ] Acessar a página de cadastrar game
-* [ ] No campo 'Platforms' não inserir nenhum dado
-* [ ] Solicitar alguma ação
-* [ ] Aparecer uma mensagem de erro informando informando que nenhum foi pacote foi adicionado no campo 'Platforms' e a ação não será realizada
+* [x] Acessar a página de cadastrar game
+* [x] No campo 'Platforms' não inserir nenhum dado
+* [x] Solicitar alguma ação
+* [x] Aparecer uma mensagem de erro informando informando que nenhum foi pacote foi adicionado no campo 'Platforms' e a ação não será realizada
  
 TC03 - Campo 'Platform name' vazio
-* [ ] Acessar a página de cadastrar game
-* [ ] No campo 'Platform name' não inserir nenhum dado
-* [ ] Solicitar alguma ação
-* [ ] Aparecer uma mensagem de erro informando informando que nenhum foi pacote foi adicionado no campo 'Platform name' e a ação não será realizada
+* [x] Acessar a página de cadastrar game
+* [x] No campo 'Platform name' não inserir nenhum dado
+* [x] Solicitar alguma ação
+* [x] Aparecer uma mensagem de erro informando informando que nenhum foi pacote foi adicionado no campo 'Platform name' e a ação não será realizada
  
 TC04 - Campo 'Platform icon' vazio
-* [ ] Acessar a página de cadastrar game
-* [ ] No campo 'Platform icon' não inserir nenhum dado
-* [ ] Solicitar alguma ação
-* [ ] Aparecer uma mensagem de erro informando informando que nenhum foi pacote foi adicionado no campo 'Platform icon' e a ação não será realizada
+* [x] Acessar a página de cadastrar game
+* [x] No campo 'Platform icon' não inserir nenhum dado
+* [x] Solicitar alguma ação
+* [x] Aparecer uma mensagem de erro informando informando que nenhum foi pacote foi adicionado no campo 'Platform icon' e a ação não será realizada
  
 TC05 - Adicionar outro(a) Package
-* [ ] Acessar a página de cadastrar game
-* [ ] O campo ‘Package’ está com uma quantidade de submissões insuficiente ao administrador.
-* [ ] Apresentar uma nova submissão de 'Package' seguida da anterior.
+* [x] Acessar a página de cadastrar game
+* [x] O campo ‘Package’ está com uma quantidade de submissões insuficiente ao administrador.
+* [x] Apresentar uma nova submissão de 'Package' seguida da anterior.
 
 #### Parâmetros de qualidade de código
 
