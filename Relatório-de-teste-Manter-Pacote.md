@@ -18,6 +18,8 @@ O teste desta funcionalidade foi feito de forma fácil com o auxilio da ferramen
 
 3. A qualidade do código não segue os padrões definidos pela comunidade python, vários erros foram encontrados pela ferramenta de análise estática [Flake8](http://flake8.pycqa.org/en/latest/).
 
+4. Os problemas de folha de estilo e erros de implementação podem ser verificados [aqui](data/analise.txt).
+
 ## Conclusão de analise da funcionalidade
 
 A ferramenta *Selenium* é de muita qualidade e realmente facilita imensamente a criação de testes de aceitação. Porém apenas utilizar o código gerado não é suficiente para testar a aplicação, necessário ter conhecimento de testes e do código gerado para corrigir erros de comportamento, duplicação de código, qualidade de código e erro em urls.
