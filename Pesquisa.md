@@ -74,6 +74,11 @@ Verificar se o mecanismos (checklist) escolhidos se adequaram para a validação
 
 <p align="justify">Os papéis de pesquisador e testador serão executados pelos membros da equipe de alunos da disciplina de Verificação e Validação de Software. A equipe de testadores será constituída também dos membros da disciplina de Metodologias de Desenvolvimento de Software. Enquanto, o papel de orientador será executado pelo professor e monitor da disciplina.
 
+### 2.4. Contexto
+	
+<p align="justify">O projeto em questão trata-se de um trabalho desenvolvido na disciplina de GPP/MDS em que há um desenvolvimento de uma plataforma de jogos. Atualmente a Universidade de Brasília (UnB) oferece aos seus alunos diversas disciplinas em diferentes áreas que são integradas umas com as outras com o fim de desenvolver um jogo digital completo. Nessas disciplinas, alunos de design que cursam a disciplina de Design de Jogos, são encarregados por desenvolver a parte artística visual do jogo, como o desenho de telas e personagens. Os alunos de programação que cursam a disciplina Tópicos especiais em jogos digitais, desenvolvem toda a lógica para o funcionamento dos jogos. Os alunos da disciplina Música para jogos, são responsáveis por todos os efeitos sonoros dos jogos. Desta forma, sentiu-se a necessidade de se criar um portfólio para os jogos criados pelos alunos dessas disciplinas, dando origem a plataforma de jogos.
+
+
 ## 3. Questões de pesquisa
 
 1. **É possível garantir que uma funcionalidade está validada com o resultado de uma ferramenta de teste de aceitação automatizado?**
