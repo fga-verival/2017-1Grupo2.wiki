@@ -1,0 +1,21 @@
+test_25.py:3:1: F401 'selenium.webdriver.common.by.By' imported but unused
+test_25.py:4:1: F401 'selenium.webdriver.common.keys.Keys' imported but unused
+test_25.py:8:1: F401 'time' imported but unused
+test_25.py:8:1: F401 're' imported but unused
+test_25.py:8:16: E401 multiple imports on one line
+test_25.py:10:1: E302 expected 2 blank lines, found 1
+test_25.py:17:1: W293 blank line contains whitespace
+test_25.py:26:80: E501 line too long (81 > 79 characters)
+test_25.py:29:80: E501 line too long (89 > 79 characters)
+test_25.py:35:80: E501 line too long (87 > 79 characters)
+test_25.py:41:80: E501 line too long (87 > 79 characters)
+test_25.py:44:1: W293 blank line contains whitespace
+test_25.py:46:12: E701 multiple statements on one line (colon)
+test_25.py:47:43: E701 multiple statements on one line (colon)
+test_25.py:49:1: W293 blank line contains whitespace
+test_25.py:51:12: E701 multiple statements on one line (colon)
+test_25.py:52:44: E701 multiple statements on one line (colon)
+test_25.py:54:1: W293 blank line contains whitespace
+test_25.py:64:16: E701 multiple statements on one line (colon)
+test_25.py:65:1: W293 blank line contains whitespace
+test_25.py:70:1: E305 expected 2 blank lines after class or function definition, found 1
