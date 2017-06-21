@@ -59,5 +59,8 @@ Colocar aqui o checklist dos parâmetros do flake
 
 ## Conclusão de analise da funcionalidade
 
-Para a execução do checklist foi verificado cada item listado acima, seguindo os passos e conferindo se os resultados obtidos eram de acordo com o esperado. Os resultados correspondentes a 
+Para a execução do checklist foi verificado cada item listado acima, seguindo os passos e conferindo se os resultados obtidos eram de acordo com o esperado. Os resultados correspondentes a:
+* [x] O código gerado pela ferramenta condiz com os passos determinados na interface da mesma.
+* [x] O código gerado pela ferramenta realmente testa a funcionalidade, ou seja, o retorno do teste feito pela ferramenta e o mesmo do esperado.
+Foram executados e todos os resultados fornecidos pela ferramenta apresentaram o resultado esperado.
 
