@@ -22,7 +22,7 @@
 
 ### 3.1.1 Adaptabilidade ao Ambiente de Hardware
 
-**Descrição:** Consiste em observar se um sistema de Software é capaz de se adaptar a um ambiente de software.
+**Descrição:** Consiste em observar se um sistema de Software é capaz de se adaptar a um ambiente de hardware.
 
 **Variáveis:** 
 A = (Número de funções operacionais cujas tarefas não foram concluídas ou não resultaram suficientes para atender os níveis adequados durante os testes operacionais combinados com hardware ambiental) . 
