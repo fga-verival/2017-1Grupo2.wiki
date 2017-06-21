@@ -68,7 +68,9 @@ Com base na pesquisa-ação realizada conseguimos aferir respostas as perguntas 
 
 ## 6. Conclusão
 
+#### 6.1 Conclusão do projeto
 
+#### 6.2 Experiência da equipe com pesquisa ação
 
 ## 7. Referências
 
