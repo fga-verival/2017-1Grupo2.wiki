@@ -10,12 +10,34 @@ A funcionalidade a ser verificada através da ferramenta será o de "Manter Perf
 
 ### Checklist Específico
 #### Passos a serem verificados
- 
-
+Os passos a passos seguidos foram os mesmos estabelecidos em [Relatório de testes](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Relat%C3%B3rio-de-Testes) no tópico 5, UC01 Manter Perfil do administrador.
 
 #### Parâmetros de qualidade de código
+**Código de acordo com a folha de estilo (pep8):**
 
-Colocar aqui o checklist dos parâmetros do flake
+* [ ] A identação segue ao padrão de estilo? Ex: Não mistura tabulações e espaços? existe identação nos lugares esperados? Existe identação onde não deveria ter?
+
+* [ ] Os espaços em branco seguem ao padrão de estilo? Ex: Existem espaços antes ou depois de “(” , “)”   e “:”  ? Existem múltiplos espaços antes ou depois de um operador? Existem múltiplas tabulações antes ou depois de um operador?
+
+* [ ] As linhas em branco seguem ao padrão de estilo? Ex: Era esperado uma linha em branco mas não tem. Existem linhas em branco depois de um decorador de função? Existem as duas linhas em branco depois do fim de uma declaração de classe?
+
+* [ ] Os imports seguem ao padrão de estilo? Ex: Existem múltiplos imports em uma linha? Os imports estão no início do arquivo?
+
+* [ ] O tamanho da linha segue ao padrão de estilo? Ex: As linhas não são muito longas (menos de 79 caracteres)?
+
+* [ ] As declarações seguem ao padrão de estilo? Ex: Existem múltiplas declarações em uma linha? As declarações terminam com “ ;” ? Não existem comparação de tipos, usa-se o “ isinstance()” ? Comparações buleanas seguem o padrão?
+
+* [ ] Existe erros de runtime? Ex: SyntaxError, IndentationError ou IOError?
+
+
+**Código sem erros de lógica e sintaxe (pyflakes):**
+* [ ] Existem erros relativos a imports? Um modulo é importado e nunca usado?
+
+* [ ] Existe repetição de dados? Chaves de um dicionário ou valores? Muitas expressões na atribuição de valores de uma só vez?
+
+* [ ] Existem expressões usadas de forma errada? Ex: Existem algum break ou continue fora de um loop? Existem um continue dentro de um bloco finaly? Existe um return fora de uma função?
+
+* [ ] Existem erros na atribuição de variáveis? Ex: Existem variáveis referenciadas antes da definição? Existem variáveis declaradas e nunca usadas? Há duplicação no argumento de funções?
 
 ## Conclusão de analise da funcionalidade
 
