@@ -60,13 +60,13 @@ TC05 - Adicionar outro(a) Package
 
 
 **Código sem erros de lógica e sintaxe (pyflakes):**
-* [ ] Existem erros relativos a imports? Um modulo é importado e nunca usado?
+* [ ] Não existem erros relativos a imports? Um modulo é importado e nunca usado?
 
-* [x] Existe repetição de dados? Chaves de um dicionário ou valores? Muitas expressões na atribuição de valores de uma só vez?
+* [x] Não existe repetição de dados? Chaves de um dicionário ou valores? Muitas expressões na atribuição de valores de uma só vez?
 
-* [x] Existem expressões usadas de forma errada? Ex: Existem algum break ou continue fora de um loop? Existem um continue dentro de um bloco finaly? Existe um return fora de uma função?
+* [x] Não existem expressões usadas de forma errada? Ex: Existem algum break ou continue fora de um loop? Existem um continue dentro de um bloco finaly? Existe um return fora de uma função?
 
-* [x] Existem erros na atribuição de variáveis? Ex: Existem variáveis referenciadas antes da definição? Existem variáveis declaradas e nunca usadas? Há duplicação no argumento de funções?
+* [x] Não existem erros na atribuição de variáveis? Ex: Existem variáveis referenciadas antes da definição? Existem variáveis declaradas e nunca usadas? Há duplicação no argumento de funções?
 
 ## Conclusão de analise da funcionalidade
 
