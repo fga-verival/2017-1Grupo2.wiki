@@ -60,18 +60,18 @@
 ## 4. Objetivos
 
 ### 4.1 Objetivo geral
-<p align="justify"> O objetivo geral da pesquisa é atestar se determinada ferramenta de automatização de testes de aceitação consegue gerar resultados significativos para validar se determinada funcionalidade do sistema está de acordo com o desejado.
+<p align="justify"> O objetivo geral da pesquisa é atestar se determinada ferramenta de automatização de testes de aceitação consegue gerar resultados significativos para validar se determinada funcionalidade do sistema está de acordo com o desejado, ou seja, se o testes gerados automaticamente realmente testam a funcionalidade.
 
-<p align="justify"> Para atingir este objetivo será utilizado como parâmetro de comparação a técnica de revisões formais, na qual, analisaremos os resultados gerados tanto pela ferramenta quanto pela técnica de revisão. A partir dessas responderemos a seguintes questões levantadas no tópico seguinte.
+<p align="justify"> Para atingir este objetivo será utilizado como parâmetro de comparação a técnica de revisões formais, na qual, analisaremos os resultados gerados tanto pela ferramenta quanto pela técnica de revisão. A partir dessas responderemos a seguintes questões levantadas no tópico seguinte para analisarmos o resultado gerado pela ferramenta e o resultado gerado pela técnica de revisão.
 
 ### 4.2 Objetivo específicos
 <p align="justify">Levantar possíveis ferramentas de teste de aceitação para a pesquisa
-Levantar parâmetros para comparar as ferramentas de teste de aceitação**
+Levantar parâmetros para comparar as ferramentas de **teste de aceitação**
 Averiguar a mais indica para a aplicação selecionada, no caso a plataforma de jogos
 Definir a atuação das revisões técnicas formais na validação dos resultados da ferramenta
 Escolher os mecanismos de revisões técnicas formais
 Aplicação das revisões técnicas formais no resultado gerado pela ferramenta
-Verificar se o mecanismos(checklist) escolhidos se adequaram para a validação dos resultados da ferramenta
+Verificar se o mecanismos (checklist) escolhidos se adequaram para a validação dos resultados da ferramenta
 
 ## 5. Questões de pesquisa
 
