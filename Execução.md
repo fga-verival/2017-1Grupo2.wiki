@@ -1,14 +1,22 @@
 ## Sumário
 
-[1. Descrição do Contexto](#1-descrição-do-contexto)
+[1. Introdução ](#1-introdução)
 
-[2. Testes de Aceitação automatizados](#3-testes-de-aceitação-automatizados)
+[2. Descrição do Contexto](#2-descrição-do-contexto)
 
-[3. Checklist](#4-checklist)
+[3. Testes de Aceitação automatizados](#3-testes-de-aceitação-automatizados)
 
-[4. Planejamentos Futuros](#5-planejamentos-futuros)
+[4. Checklist](#4-checklist)
 
-## 1. Descrição do Contexto
+[5. Planejamentos Futuros](#5-planejamentos-futuros)
+
+## 1. Introdução
+
+Este artefato é referente ao primeiro contato do grupo com o contexto do projeto, pesquisa-ação e elaboração de testes com a ferramenta *Selenium IDE*.
+
+Aqui está documentado todas as atividades e artefatos elaborados para o primeiro ponto de controle.
+
+## 2. Descrição do Contexto
 
 A pesquisa-ação será aplicada no contexto das disciplinas de GPP e MDS, onde alunos do campus de Engenharias da UnB do curso de Engenharia de Software formam um grupo para produzir um software.
 
@@ -16,13 +24,13 @@ A aplicação em questão se trata da [Games UnB](https://github.com/fga-gpp-mds
 
 O Software é dividido em 2 partes, **Django** como backend e **React** como frontend. Para o contexto da disciplina os testes de aceitação serão implementados apenas em uma das camadas, sendo esta o backend.
 
-## 2. Testes de Aceitação automatizados
+## 3. Testes de Aceitação automatizados
 
 A implementação dos testes de aceitação foram feitos usando a ferramenta escolhida, e podem ser encontradas [Repositório do grupo](https://github.com/fga-verival/2017-1Grupo2).
 
 Os testes de aceitação foram feitos de acordo com a descrição e definição dos testes de aceitação manual feitos pela própria equipe de desenvolvimento do projeto. Estes testes podem ser encontrados na [Wiki](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Relat%C3%B3rio-de-Testes) do projeto original.
 
-## 3. Checklist
+## 4. Checklist
 Os checklists foram dividos em 2 categorias: Os específicos e os gerais. Sendo os gerais, os itens que todas as funcionalidades devem atender. E os específicos, os itens que somente a funcionalidade deve atender. Esse é representado por passos a passos do que deve ser feito.
 
 ### Checklist Geral
@@ -33,11 +41,11 @@ Os checklists foram dividos em 2 categorias: Os específicos e os gerais. Sendo 
 ### Checklist Específicos
 
 Encontram se na página de cada relatório de checklist.
-## 4. Planejamentos Futuros
+## 5. Planejamentos Futuros
 
 De acordo com as métricas definidas, checklist definido e dados coletados do projeto, após o ponto de controle a equipe vai focar em finalizar a coleta de informações do projeto, e também interpretar todas essas informações para garantir que a pesquisa-ação alcance seu objetivo.
 
-### 4.1. Análise dos testes de aceitação
+### 5.1. Análise dos testes de aceitação
 
 Após todos os testes de aceitação serem feitos com a utilização da ferramenta **Selenium** foi executado análise desses artefatos com a utilização de uma ferramenta de análise estática chamada [flake8](http://flake8.pycqa.org/en/latest/).
 

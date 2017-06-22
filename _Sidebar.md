@@ -11,7 +11,7 @@
 
 
 ## Execução
-* [Execução](https://github.com/fga-verival/2017-1Grupo2/wiki/Execução)
+* [Pré-execução](https://github.com/fga-verival/2017-1Grupo2/wiki/Execução)
 
 ### Iteração 01
   * **Relatórios dos Testes**
@@ -43,4 +43,3 @@
 ## Teste de Software
 
 * [Relatório Plano de Teste](https://github.com/fga-verival/2017-1Grupo2/wiki/relatorio-cruzada)
-

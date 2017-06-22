@@ -3,10 +3,9 @@
 [1. Introdução](#1-tema)  
 [2. Questões de pesquisa](#2-quest%C3%B5es-de-pesquisa)   
 [3. Respostas de pesquisa](#3-respostas-de-pesquisa)
-[4. Mudanças](#4-mudanças)
-[5. Artefatos](#5-artefatos)   
-[6. Conclusão](#6-conclusão)    
-[7. Referências](#6-referências)    
+[4. Artefatos](#4-artefatos)   
+[5. Conclusão](#5-conclusão)    
+[6. Referências](#6-referências)    
 
 --------
 
@@ -30,23 +29,25 @@
 
 Com base na pesquisa-ação realizada conseguimos aferir respostas as perguntas levantadas em nossa metodologia de pesquisa escolhida. Sendo, respectivamente, as respostas para as questões apresentadas no tópico anterior:
 
-1. Com base nos parâmetros que estabelecemos para responder esta questão, a resposta é: Sim, é possível que a funcionalidade seja validada. 
+1. Com base nos parâmetros que estabelecemos para responder esta questão, a resposta é: Sim, é possível que a funcionalidade seja validada. É possível conferir os motivos na descrição dos testes e checklist na seção 4 deste documento.
 
-2. 
+2. Sim. Todos os resultados gerados pela execução do checklist, que foi a ferramenta da revisão técnica formal, foram iguais aos resultados da ferramenta. É possível assegurar que a ferramenta *Selenium IDE* testa uma funcionalidade devido a isso. É possível conferir os motivos na descrição dos testes e checklist na seção 4 deste documento.
 
-3.
+3. Sim. Durante a Pesquisa-ação, foram definidas métricas e itens que averiguassem os testes em relação a sua qualidade e validade. Os itens do checklist podem ser verificadas na seção 4 deste documento.
 
-## 4. Mudanças
+## 4. Artefatos
 
-## 5. Artefatos
+Durante a pesquisa-ação, foram definidos artefatos de acordo com o processo elaborado. Eles foram usados para documentar cada passo dado pelo grupo, assim garantir que o conhecimento adquirido não fosse perdido.
 
-### 5.1. Artefatos da Ferramenta
+Para melhor compreesão, cada artefato está elencado nos links abaixo.
 
-#### 5.1.1. Testes
+### 4.1. Artefatos da Ferramenta
+
+#### 4.1.1. Testes
 
 [Testes](https://github.com/fga-verival/2017-1Grupo2/tree/devel/backend/game/tests/acceptance)
 
-#### 5.1.2. Relatório
+#### 4.1.2. Relatórios de construção dos testes
 
 1. [Login](https://github.com/fga-verival/2017-1Grupo2/wiki/Relat%C3%B3rio-de-teste-Login)
 
@@ -66,13 +67,31 @@ Com base na pesquisa-ação realizada conseguimos aferir respostas as perguntas 
 
 3. [Manter Perfil do Administrador]()
 
-## 6. Conclusão
+## 5. Conclusão
 
-#### 6.1 Conclusão do projeto
+#### 5.1 Experiência da equipe com pesquisa ação
 
-#### 6.2 Experiência da equipe com pesquisa ação
+Dos 9 integrantes da disciplina de [Verficação & validação de Software](https://github.com/fga-verival/2017-1Grupo2/wiki), 3 deles fazem parte da equipe que desenvolve o projeto usado na disciplina de [Gestão e Produção de Portifóli](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki#reports?report=burndown&milestoneId=2552453).
 
-## 7. Referências
+Com o objetivo da aplicação de uma pesquisa-ação, a atuação destes integrantes foi de grande importancia para:
+
+1. Configurar o ambiente de testes dos integrantes do grupo de Ver&Val.
+
+2. Mostrar e garantir a compreesão do contexto do produto construído em GPP.
+
+3. Elaboração de testes de aceitação.
+
+Estas atividades foram garantidas por estes membros que apoiaram, e além disso participaram, delas.
+
+#### 5.2 Conclusão do projeto
+
+Como foi observado com a respostas das perguntas, é possível testar funcionalidades do software com a *Selenium IDE*. Porém, como descrito nos relatórios, apenas os artefatos gerados pela ferramenta não são suficientes, é necessário fazer adaptações e correções para que os testes gerados tenham o comportamento adequado.
+
+Além disso, também é necessário melhorar os testes, como foi mostrado com a análise da ferramenta de análise estática. A ferramenta não gera código de qualidade.
+
+Apesar de problemas, é notável que a ferramenta facilita a criação e execução de testes de aceitação automatizados.
+
+## 6. Referências
 
 BERNARDO, Paulo C; KON, Fabio. A Importância dos Testes Automatizados. Engenharia de Software Magazine, volume 1, p54-57. 2008. Disponível em:  [ime](https://www.ime.usp.br/~kon/papers/EngSoftMagazine-IntroducaoTestes.pdf). Acesso em: 16 de abril de 2017.
 
