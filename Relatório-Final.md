@@ -39,33 +39,29 @@ Com base na pesquisa-ação realizada conseguimos aferir respostas as perguntas 
 
 Durante a pesquisa-ação, foram definidos artefatos de acordo com o processo elaborado. Eles foram usados para documentar cada passo dado pelo grupo, assim garantir que o conhecimento adquirido não fosse perdido.
 
-Para melhor compreesão, cada artefato está elencado nos links abaixo.
+Para melhor compreensão, cada artefato está elencado nos links abaixo.
 
-### 4.1. Artefatos da Ferramenta
+O planejamento anteriormente feito as iterações estão apresentados no arquivo: [Pré-execução](https://github.com/fga-verival/2017-1Grupo2/wiki/Execução)
 
-#### 4.1.1. Testes
+### 4.1. Iteração 01
+#### 4.1.1. Funcionalidade de Logar no sistema
+* [Relatório de construção dos testes de aceitação para o Login](https://github.com/fga-verival/2017-1Grupo2/wiki/Relat%C3%B3rio-de-teste-Login)
+* [Relatório de aplicação das revisões técnicas formais sobre os resultados do teste de aceitação da funcionalidade: Login](https://github.com/fga-verival/2017-1Grupo2/wiki/Relat%C3%B3rio-da-funcionalidade-Login)
 
-[Testes](https://github.com/fga-verival/2017-1Grupo2/tree/devel/backend/game/tests/acceptance)
+#### 4.1.2. Funcionalidade Manter Pacote
+* [Relatório de construção dos testes de aceitação para a funcionalidade de Manter Pacote](https://github.com/fga-verival/2017-1Grupo2/wiki/Relat%C3%B3rio-de-teste-Manter-Pacote)
+* [Relatório de aplicação das revisoes tecnicas formais sobre os resultados do teste de aceitação da funcionalidade: Manter Pacote](https://github.com/fga-verival/2017-1Grupo2/wiki/Relat%C3%B3rio-da-funcionalidade-Manter-Pacote)
 
-#### 4.1.2. Relatórios de construção dos testes
+### 4.2 Iteraçao 02
+#### 4.2.1. Funcionalidade de Manter Perfil do Administrador
+* [Relatório de construção dos testes de aceitação para a funcionalidade de Manter Perfil do Administrador](https://github.com/fga-verival/2017-1Grupo2/wiki/Relat%C3%B3rio-de-teste-Manter-Perfil-do-Administrador)
+* [Relatório de aplicação das revisões técnicas formais sobre os resultados do teste de aceitação da funcionalidade: Manter Perfil do Administrador](https://github.com/fga-verival/2017-1Grupo2/wiki/Relatório-da-funcionalidade-Manter-Perfil-do-Administrador)
 
-1. [Login](https://github.com/fga-verival/2017-1Grupo2/wiki/Relat%C3%B3rio-de-teste-Login)
+#### 4.2.2. Funcionalidade Manter Jogo
+* [Relatório de construção dos testes de aceitação para a funcionalidade de Manter Jogo](https://github.com/fga-verival/2017-1Grupo2/wiki/Relatório-de-teste-Manter-Jogo)
+* [Relatório de aplicação das revisões técnicas formais sobre os resultados do teste de aceitação da funcionalidade: Manter Jogo](https://github.com/fga-verival/2017-1Grupo2/wiki/Relatório-da-funcionalidade-Manter-Jogo)
 
-2. [Manter Pacote](https://github.com/fga-verival/2017-1Grupo2/wiki/Relat%C3%B3rio-de-teste-Manter-Pacote)
-
-3. [Manter Perfil do Administrador](https://github.com/fga-verival/2017-1Grupo2/wiki/Relat%C3%B3rio-de-teste-Manter-Perfil-do-Administrador)
-
-### 5.2. Artefatos da Revisão Técnica Formal
-
-#### 5.2.1. Checklist Categorizada
-
-#### 5.2.2. Relatório
-
-1. [Login](https://github.com/fga-verival/2017-1Grupo2/wiki/Relat%C3%B3rio-da-funcionalidade-Login)
-
-2. [Manter Pacote](https://github.com/fga-verival/2017-1Grupo2/wiki/Relat%C3%B3rio-da-funcionalidade-Manter-Pacote)
-
-3. [Manter Perfil do Administrador]()
+Todos os testes de aceitação realizados pela equipe de Verificação e Analise de software podem ser encontrados em: [Testes de aceitação da plataforma UnBGames](https://github.com/fga-verival/2017-1Grupo2/tree/devel/backend/game/tests/acceptance)
 
 ## 5. Conclusão
 
@@ -73,7 +69,7 @@ Para melhor compreesão, cada artefato está elencado nos links abaixo.
 
 Dos 9 integrantes da disciplina de [Verficação & validação de Software](https://github.com/fga-verival/2017-1Grupo2/wiki), 3 deles fazem parte da equipe que desenvolve o projeto usado na disciplina de [Gestão e Produção de Portifóli](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki#reports?report=burndown&milestoneId=2552453).
 
-Com o objetivo da aplicação de uma pesquisa-ação, a atuação destes integrantes foi de grande importancia para:
+Com o objetivo da aplicação de uma pesquisa-ação, a atuação destes integrantes foi de grande importância para:
 
 1. Configurar o ambiente de testes dos integrantes do grupo de Ver&Val.
 
