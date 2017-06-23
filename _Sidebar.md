@@ -9,6 +9,9 @@
 * [[Escolha da Ferramenta]]
 * [GQM](https://github.com/fga-verival/2017-1Grupo2/wiki/GQM-(Goal,-Question,-Metric))
 
+## Relatório final
+
+* [Relatório Final](https://github.com/fga-verival/2017-1Grupo2/wiki/Relatório-Final)
 
 ## Execução
 * [Pré-execução](https://github.com/fga-verival/2017-1Grupo2/wiki/Execução)
@@ -27,10 +30,6 @@
   * **Relatórios dos Checklist**
     * [Manter Perfil do Administrador](https://github.com/fga-verival/2017-1Grupo2/wiki/Relatório-da-funcionalidade-Manter-Perfil-do-Administrador)
     * [Manter Jogo](https://github.com/fga-verival/2017-1Grupo2/wiki/Relatório-da-funcionalidade-Manter-Jogo)
-
-### Relatório final
-
-* [Relatório Final](https://github.com/fga-verival/2017-1Grupo2/wiki/Relatório-Final)
 
 # Cruzadas
 
